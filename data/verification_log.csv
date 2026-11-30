@@ -94,3 +94,5 @@ V100,2026-11-23,S086,Inspect recommendation tracker and attempt direct capture,f
 V101,2026-11-23,S087,Inspect release summary and event descriptions in browser,full_text,Preserve scramble definition and selected week. Not an incursion count.
 V102,2026-11-23,S088,Inspect release summary and date; attempt direct capture,full_text_http_403,Retain full-page April3 versus search-date April2 conflict.
 V103,2026-11-23,S089,Inspect release summary and event descriptions in browser,full_text,Four alerts involve multiple aircraft. Obtain full series before inferring trend.
+V104,2026-11-30,S090,Inspect and capture local official full text; compare browser retrieval,full_text_browser_403,Get incident-level exploitation and outcome records; do not equate possible impacts with observed disruption.
+V105,2026-11-30,S091,Inspect dated bulletin and capture original HTML; attempt circular download,full_text_pdf_403,Retrieve underlying circular and compare versions; do not infer activation.

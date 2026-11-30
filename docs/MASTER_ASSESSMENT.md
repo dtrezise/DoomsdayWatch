@@ -57,3 +57,7 @@ DVIDS supplies the official unit publication and matching photograph for F011, r
 ## November 23 historical follow-up
 
 GAO's stockpile recommendation trackers describe remedial guidance issued in 2025. This follow-up qualifies the historical coordination deficiencies recorded in the November 16 review. The [November 23 review](../reports/2026-11-23_research_review.md) retains the distinction between documented governance changes and measured operational performance, and records selected Baltic air-policing releases for future series construction.
+
+## November 30 documentary review
+
+C067 records the joint cold-chain cyber warning without treating conditional physical effects as observed losses. C068/B062 add FEMA’s 2024 continuity-guidance announcement as policy context. Neither establishes abnormal activation or a shared cause. See the [weekly review](../reports/2026-11-30_research_review.md).
