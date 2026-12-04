@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-03T02:38:00.981840+00:00",
+  "checked_at": "2026-12-04T13:28:42.747376+00:00",
   "stale_after_hours": 36,
   "items": [
     {
@@ -8,7 +8,7 @@
       "label": "Doomsday Clock",
       "value": "85 seconds",
       "state": "verified",
-      "checked_at": "2026-12-03T02:38:00.981840+00:00",
+      "checked_at": "2026-12-04T13:28:42.747376+00:00",
       "source_url": "https://thebulletin.org/doomsday-clock/",
       "source_refs": [
         "https://thebulletin.org/doomsday-clock/"
@@ -18,19 +18,19 @@
         {
           "url": "https://thebulletin.org/doomsday-clock/",
           "outcome": "retrieved",
-          "sha256": "a52cba0b10b90cfda543a53b1e73013d3d264aa6ca07e9bf807899056c5056db",
+          "sha256": "49673133bd14526fb816c06b92ee2e20461fb8f4cd8c6f032d6e3f35f528a8b6",
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-03T02:38:00.981840+00:00",
-      "sha256": "a52cba0b10b90cfda543a53b1e73013d3d264aa6ca07e9bf807899056c5056db"
+      "verified_at": "2026-12-04T13:28:42.747376+00:00",
+      "sha256": "49673133bd14526fb816c06b92ee2e20461fb8f4cd8c6f032d6e3f35f528a8b6"
     },
     {
       "id": "dhs",
       "label": "US Homeland Security",
       "value": "No active advisory",
       "state": "verified",
-      "checked_at": "2026-12-03T02:38:00.981840+00:00",
+      "checked_at": "2026-12-04T13:28:42.747376+00:00",
       "source_url": "https://www.dhs.gov/ntas/1.1/feed.xml",
       "source_refs": [
         "https://www.dhs.gov/national-terrorism-advisory-system",
@@ -47,10 +47,10 @@
         {
           "url": "https://www.dhs.gov/national-terrorism-advisory-system",
           "outcome": "retrieved",
-          "sha256": "4fcb1e4670ff195eeac5b6bc366d40e7efd8bd2c4d9cfbe11f2a8bc5822bfb38"
+          "sha256": "e999069a903db91cfd2ec40dbb538803cb77bf9ddca50b53d0e3610321791619"
         }
       ],
-      "verified_at": "2026-12-03T02:38:00.981840+00:00",
+      "verified_at": "2026-12-04T13:28:42.747376+00:00",
       "sha256": "73dd2580819e216684b5b3539ac8c12e98cba1a35de8b60cac51acd5717a268b",
       "advisories": [],
       "expired_entries": 0,
@@ -61,7 +61,7 @@
       "label": "Europe / United Kingdom",
       "value": "SEVERE",
       "state": "verified",
-      "checked_at": "2026-12-03T02:38:00.981840+00:00",
+      "checked_at": "2026-12-04T13:28:42.747376+00:00",
       "source_url": "https://www.gov.uk/terrorism-national-emergency",
       "source_refs": [
         "https://www.gov.uk/terrorism-national-emergency"
@@ -71,19 +71,19 @@
         {
           "url": "https://www.gov.uk/terrorism-national-emergency",
           "outcome": "retrieved",
-          "sha256": "e5bff809a4a8395635032f9db04747e26036bb88a6c111ef9c6d27c4dd452656",
+          "sha256": "280c85d4562d8a6e7b96e036c72e6aa2765edeba8de7d138593537a4c0e2d6fc",
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-03T02:38:00.981840+00:00",
-      "sha256": "e5bff809a4a8395635032f9db04747e26036bb88a6c111ef9c6d27c4dd452656"
+      "verified_at": "2026-12-04T13:28:42.747376+00:00",
+      "sha256": "280c85d4562d8a6e7b96e036c72e6aa2765edeba8de7d138593537a4c0e2d6fc"
     },
     {
       "id": "france",
       "label": "Europe / France",
       "value": "Vigilance renforcée",
       "state": "verified",
-      "checked_at": "2026-12-03T02:38:00.981840+00:00",
+      "checked_at": "2026-12-04T13:28:42.747376+00:00",
       "source_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/vigilance-renforcee-pour-les-ressortissants-francais-a-l-etranger",
       "source_refs": [
         "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/vigilance-renforcee-pour-les-ressortissants-francais-a-l-etranger"
@@ -93,7 +93,7 @@
         {
           "url": "https://www.sgdsn.gouv.fr/vigipirate",
           "outcome": "source_blocked",
-          "sha256": "895fcd732f975ccfbfffe9e2601891fd6f7c10178d590f71ec32c3820ae58ead",
+          "sha256": "bce7c131b80be5cc2b4ac9ba22bb4ad0ba5aaab0b5e0c07761f4fe963ed8ffb7",
           "reason": "Public source returned a security/interstitial page"
         },
         {
@@ -103,7 +103,7 @@
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-03T02:38:00.981840+00:00",
+      "verified_at": "2026-12-04T13:28:42.747376+00:00",
       "sha256": "85727811c06f558e6c15fc3e241cfc1a3b68399209ff977e7a4922a10171ba92",
       "source_date": "2026-09-10",
       "review_due": "2026-12-09T00:00:00+00:00"
