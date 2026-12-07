@@ -61,3 +61,7 @@ GAO's stockpile recommendation trackers describe remedial guidance issued in 202
 ## November 30 documentary review
 
 C067 records the joint cold-chain cyber warning without treating conditional physical effects as observed losses. C068/B062 add FEMA’s 2024 continuity-guidance announcement as policy context. Neither establishes abnormal activation or a shared cause. See the [weekly review](../reports/2026-11-30_research_review.md).
+
+## December7 documentary review
+
+NATO’s transcript qualifies the Polish-response record by distinguishing authorization from completed movement and identifying a lack of consensus on interceptions over Ukraine. SIPRI and FEMA add limited2025 and2024 baseline context. Dated NOAA and Sentry captures improve hazard-source coverage without establishing an enduring all-clear. See the [weekly review](../reports/2026-12-07_research_review.md). No anomaly rating changed.
