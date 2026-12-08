@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T13:30:14.669556+00:00",
+  "checked_at": "2026-12-08T13:33:30.677071+00:00",
   "stale_after_hours": 36,
   "items": [
     {
@@ -8,7 +8,7 @@
       "label": "Doomsday Clock",
       "value": "85 seconds",
       "state": "verified",
-      "checked_at": "2026-12-07T13:30:14.669556+00:00",
+      "checked_at": "2026-12-08T13:33:30.677071+00:00",
       "source_url": "https://thebulletin.org/doomsday-clock/",
       "source_refs": [
         "https://thebulletin.org/doomsday-clock/"
@@ -18,19 +18,19 @@
         {
           "url": "https://thebulletin.org/doomsday-clock/",
           "outcome": "retrieved",
-          "sha256": "d7d795e09379276558f07205e1a301b96df711a231d4b394f40298c080dcc961",
+          "sha256": "7da27c338ba7920b1a9832110f043d3f692beabe5ad4836ed6b862a15d9bbe5f",
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-07T13:30:14.669556+00:00",
-      "sha256": "d7d795e09379276558f07205e1a301b96df711a231d4b394f40298c080dcc961"
+      "verified_at": "2026-12-08T13:33:30.677071+00:00",
+      "sha256": "7da27c338ba7920b1a9832110f043d3f692beabe5ad4836ed6b862a15d9bbe5f"
     },
     {
       "id": "dhs",
       "label": "US Homeland Security",
       "value": "No active advisory",
       "state": "verified",
-      "checked_at": "2026-12-07T13:30:14.669556+00:00",
+      "checked_at": "2026-12-08T13:33:30.677071+00:00",
       "source_url": "https://www.dhs.gov/ntas/1.1/feed.xml",
       "source_refs": [
         "https://www.dhs.gov/national-terrorism-advisory-system",
@@ -47,10 +47,10 @@
         {
           "url": "https://www.dhs.gov/national-terrorism-advisory-system",
           "outcome": "retrieved",
-          "sha256": "20cbe0a0bf186821c5f80b2f983d69d1d7ac84183a19dead478aeace2dbd8eac"
+          "sha256": "21e8e5f5201ea56b8a4540f38a33574de576862211ba3b254f12852e90edf7ef"
         }
       ],
-      "verified_at": "2026-12-07T13:30:14.669556+00:00",
+      "verified_at": "2026-12-08T13:33:30.677071+00:00",
       "sha256": "73dd2580819e216684b5b3539ac8c12e98cba1a35de8b60cac51acd5717a268b",
       "advisories": [],
       "expired_entries": 0,
@@ -61,7 +61,7 @@
       "label": "Europe / United Kingdom",
       "value": "SEVERE",
       "state": "verified",
-      "checked_at": "2026-12-07T13:30:14.669556+00:00",
+      "checked_at": "2026-12-08T13:33:30.677071+00:00",
       "source_url": "https://www.gov.uk/terrorism-national-emergency",
       "source_refs": [
         "https://www.gov.uk/terrorism-national-emergency"
@@ -71,42 +71,52 @@
         {
           "url": "https://www.gov.uk/terrorism-national-emergency",
           "outcome": "retrieved",
-          "sha256": "d4b80a1456f9ee8502b7bef44e752a0e07b7f06cdc6e410fb231f789b633037a",
+          "sha256": "815dc0b521aa8168789214cbe501ba1db72563373d6eb335beef007015a236c4",
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-07T13:30:14.669556+00:00",
-      "sha256": "d4b80a1456f9ee8502b7bef44e752a0e07b7f06cdc6e410fb231f789b633037a"
+      "verified_at": "2026-12-08T13:33:30.677071+00:00",
+      "sha256": "815dc0b521aa8168789214cbe501ba1db72563373d6eb335beef007015a236c4"
     },
     {
       "id": "france",
       "label": "Europe / France",
-      "value": "Vigilance renforcée",
-      "state": "verified",
-      "checked_at": "2026-12-07T13:30:14.669556+00:00",
-      "source_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/vigilance-renforcee-pour-les-ressortissants-francais-a-l-etranger",
-      "source_refs": [
-        "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/vigilance-renforcee-pour-les-ressortissants-francais-a-l-etranger"
-      ],
-      "note": "France Vigipirate · national posture explicitly stated by the Foreign Ministry; publication 2026-09-10. This dated fallback is reviewed after 90 days.",
+      "value": "Source needs review",
+      "state": "needs_review",
+      "checked_at": "2026-12-08T13:33:30.677071+00:00",
+      "source_url": "https://www.sgdsn.gouv.fr/vigipirate",
+      "source_refs": [],
+      "note": "Public information exists, but the retrieved content needs review. No current risk level is inferred.",
       "attempts": [
         {
           "url": "https://www.sgdsn.gouv.fr/vigipirate",
           "outcome": "source_blocked",
-          "sha256": "580dd903c326480fa5cc12bdf2c2cbc74c588b38399ba9cc6de9d0404b302fe1",
+          "sha256": "8de3ef051f2145f39e1649b45e0c067e0735f1d60b4037b379f43655bbf7f659",
           "reason": "Public source returned a security/interstitial page"
         },
         {
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/vigilance-renforcee-pour-les-ressortissants-francais-a-l-etranger",
-          "outcome": "retrieved",
-          "sha256": "85727811c06f558e6c15fc3e241cfc1a3b68399209ff977e7a4922a10171ba92",
-          "parsed": true
+          "outcome": "needs_review",
+          "sha256": "8d4d651467fe860d2c9d0b6cc6f6865e7ca90deb9ecc03f5ad97e75a208ae81b",
+          "reason": "No explicit current national posture found"
+        },
+        {
+          "url": "https://www.education.gouv.fr/consignes-de-securite-applicables-dans-les-etablissements-relevant-du-ministere-de-l-education-456201",
+          "outcome": "source_blocked",
+          "reason": "HTTP Error 403: Forbidden"
         }
       ],
-      "verified_at": "2026-12-07T13:30:14.669556+00:00",
-      "sha256": "85727811c06f558e6c15fc3e241cfc1a3b68399209ff977e7a4922a10171ba92",
-      "source_date": "2026-09-10",
-      "review_due": "2026-12-09T00:00:00+00:00"
+      "last_verified": {
+        "value": "Vigilance renforcée",
+        "verified_at": "2026-12-07T13:30:14.669556+00:00",
+        "source_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/vigilance-renforcee-pour-les-ressortissants-francais-a-l-etranger",
+        "source_refs": [
+          "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/vigilance-renforcee-pour-les-ressortissants-francais-a-l-etranger"
+        ],
+        "note": "France Vigipirate · national posture explicitly stated by the Foreign Ministry; publication 2026-09-10. This dated fallback is reviewed after 90 days.",
+        "sha256": "85727811c06f558e6c15fc3e241cfc1a3b68399209ff977e7a4922a10171ba92",
+        "review_due": "2026-12-09T00:00:00+00:00"
+      }
     }
   ]
 }
