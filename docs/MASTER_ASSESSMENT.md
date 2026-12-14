@@ -65,3 +65,7 @@ C067 records the joint cold-chain cyber warning without treating conditional phy
 ## December7 documentary review
 
 NATO’s transcript qualifies the Polish-response record by distinguishing authorization from completed movement and identifying a lack of consensus on interceptions over Ukraine. SIPRI and FEMA add limited2025 and2024 baseline context. Dated NOAA and Sentry captures improve hazard-source coverage without establishing an enduring all-clear. See the [weekly review](../reports/2026-12-07_research_review.md). No anomaly rating changed.
+
+## December 14 oversight and order-chain review
+
+The CDM audit documents testing deficiencies and an unfinished remedy, not demonstrated compromise across its participating agencies. A signed Centralia record links repeat orders at one facility, reinforcing the need to separate document counts from emergency episodes. NASA’s PDC27 scenario is explicitly fictional. See the [weekly review](../reports/2026-12-14_research_review.md). No anomaly rating changed.

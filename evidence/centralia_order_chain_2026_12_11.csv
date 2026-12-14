@@ -1,0 +1,7 @@
+order_id,document_role,availability_end,source_id,qualification
+202-25-11,predecessor cited,2026-03-16,S098,Retrospective chain; not independent emergency
+202-25-11B,predecessor cited,2026-03-16,S098,Same endpoint as original2025 order
+202-26-18,predecessor cited,2026-06-14,S098,Same facility
+202-26-28,predecessor cited,2026-09-12,S098,Same facility
+202-26-44,predecessor inspected,2026-12-11,S099,Same facility
+202-26-54,current inspected,2027-03-11,S098,Effective2026-12-12; availability not actual dispatch

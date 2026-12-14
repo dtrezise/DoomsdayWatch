@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-09T13:26:41.649760+00:00",
+  "checked_at": "2026-12-14T13:32:01.882439+00:00",
   "stale_after_hours": 36,
   "items": [
     {
@@ -8,7 +8,7 @@
       "label": "Doomsday Clock",
       "value": "85 seconds",
       "state": "verified",
-      "checked_at": "2026-12-09T13:26:41.649760+00:00",
+      "checked_at": "2026-12-14T13:32:01.882439+00:00",
       "source_url": "https://thebulletin.org/doomsday-clock/",
       "source_refs": [
         "https://thebulletin.org/doomsday-clock/"
@@ -18,19 +18,19 @@
         {
           "url": "https://thebulletin.org/doomsday-clock/",
           "outcome": "retrieved",
-          "sha256": "7624d82631c5d0472db52027e3c81c71f2363043a9603ecba4a0c64ef7b3ec1a",
+          "sha256": "a1af0e6deaa5cf1b673ce4f7ef36104c76312987727e149baf1feddea8489f45",
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-09T13:26:41.649760+00:00",
-      "sha256": "7624d82631c5d0472db52027e3c81c71f2363043a9603ecba4a0c64ef7b3ec1a"
+      "verified_at": "2026-12-14T13:32:01.882439+00:00",
+      "sha256": "a1af0e6deaa5cf1b673ce4f7ef36104c76312987727e149baf1feddea8489f45"
     },
     {
       "id": "dhs",
       "label": "US Homeland Security",
       "value": "No active advisory",
       "state": "verified",
-      "checked_at": "2026-12-09T13:26:41.649760+00:00",
+      "checked_at": "2026-12-14T13:32:01.882439+00:00",
       "source_url": "https://www.dhs.gov/ntas/1.1/feed.xml",
       "source_refs": [
         "https://www.dhs.gov/national-terrorism-advisory-system",
@@ -47,10 +47,10 @@
         {
           "url": "https://www.dhs.gov/national-terrorism-advisory-system",
           "outcome": "retrieved",
-          "sha256": "9bdd269b6acc50bfc8570b9bbbcc292231982c9faa971d94aa44378ccdddb278"
+          "sha256": "56dceb6d75e0ab1533b62a7be4ddc8e88869bfcd8677d7475209c2cfa07a126e"
         }
       ],
-      "verified_at": "2026-12-09T13:26:41.649760+00:00",
+      "verified_at": "2026-12-14T13:32:01.882439+00:00",
       "sha256": "73dd2580819e216684b5b3539ac8c12e98cba1a35de8b60cac51acd5717a268b",
       "advisories": [],
       "expired_entries": 0,
@@ -61,7 +61,7 @@
       "label": "Europe / United Kingdom",
       "value": "SEVERE",
       "state": "verified",
-      "checked_at": "2026-12-09T13:26:41.649760+00:00",
+      "checked_at": "2026-12-14T13:32:01.882439+00:00",
       "source_url": "https://www.gov.uk/terrorism-national-emergency",
       "source_refs": [
         "https://www.gov.uk/terrorism-national-emergency"
@@ -71,19 +71,19 @@
         {
           "url": "https://www.gov.uk/terrorism-national-emergency",
           "outcome": "retrieved",
-          "sha256": "5938bbbdd87dfe1f6d26fd18e9415716933a15d6b2b7e2ef22d691a6e810fac1",
+          "sha256": "d488ee30384d332300cb29934bc8143fa9e114058e0682fbb0f8a1e4bd697b67",
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-09T13:26:41.649760+00:00",
-      "sha256": "5938bbbdd87dfe1f6d26fd18e9415716933a15d6b2b7e2ef22d691a6e810fac1"
+      "verified_at": "2026-12-14T13:32:01.882439+00:00",
+      "sha256": "d488ee30384d332300cb29934bc8143fa9e114058e0682fbb0f8a1e4bd697b67"
     },
     {
       "id": "france",
       "label": "Europe / France",
       "value": "Vigilance renforcée",
       "state": "verified",
-      "checked_at": "2026-12-09T13:26:41.649760+00:00",
+      "checked_at": "2026-12-14T13:32:01.882439+00:00",
       "source_url": "https://www.sgdsn.gouv.fr/vigipirate",
       "source_refs": [
         "https://www.sgdsn.gouv.fr/vigipirate"
@@ -93,12 +93,12 @@
         {
           "url": "https://www.sgdsn.gouv.fr/vigipirate",
           "outcome": "retrieved",
-          "sha256": "e7bb706472758b2ba4eae75399bb4de178c2271ac453feb51fcd4aa2b95e3227",
+          "sha256": "13bae743c6ed6c0e5a7555d13aca7f1c86914c01bf102e5c431421bce8c57c70",
           "parsed": true
         }
       ],
-      "verified_at": "2026-12-09T13:26:41.649760+00:00",
-      "sha256": "e7bb706472758b2ba4eae75399bb4de178c2271ac453feb51fcd4aa2b95e3227",
+      "verified_at": "2026-12-14T13:32:01.882439+00:00",
+      "sha256": "13bae743c6ed6c0e5a7555d13aca7f1c86914c01bf102e5c431421bce8c57c70",
       "review_due": "2027-01-01T00:00:00+00:00"
     }
   ]
