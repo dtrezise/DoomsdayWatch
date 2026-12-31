@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:55:00-05:00",
+  "updated_at": "2026-12-31T18:48:00-05:00",
   "entries": [
     {
       "id": "W001",
@@ -312,8 +312,8 @@
       "sector": "medical_preparedness",
       "label": "H5N1 / United States",
       "headline": "Washington state records the first US bird flu death of 2026",
-      "summary": "The patient was infected by cows at a dairy farm and had underlying health problems, Healio reported. CDC had counted 76 human cases nationwide this year as of December 4, most of them linked to dairy herds and poultry farms.",
-      "unknown": "The report does not describe spread between people. We have not yet inspected the CDC and state records behind these figures.",
+      "summary": "The patient was infected by cows at a dairy farm and had underlying health problems, Healio reported. CDC had counted 76 human cases nationwide since February 2024 as of December 4.",
+      "unknown": "The report does not describe spread between people. An earlier version of this entry gave the 76 cases as a 2026 total, following Healio; CDC’s own page shows it is cumulative since 2024. We have not inspected the state records.",
       "evidence": "reported",
       "sources": [
         {
@@ -321,6 +321,13 @@
           "title": "Early seasonal flu surge renews concern over bird flu",
           "url": "https://www.healio.com/news/infectious-disease/20261216/early-seasonal-flu-surge-renews-concern-over-bird-flu",
           "published_at": "2026-12-16",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Centers for Disease Control and Prevention",
+          "title": "A(H5) Bird Flu: Current Situation",
+          "url": "https://www.cdc.gov/bird-flu/situation-summary/index.html",
+          "published_at": "2026-12-04",
           "read_on": "2026-12-31"
         }
       ],
@@ -396,6 +403,292 @@
           "read_on": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "W017",
+      "slug": "trump-no-iran-decision-bandar-abbas",
+      "event_date": "2026-12-31",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Iran",
+      "headline": "Trump says he has not decided on Iran strikes; blasts reported near Bandar Abbas",
+      "summary": "President Trump told Axios on December 31 that “we haven’t made a decision” on new strikes. Two unnamed sources told The Jerusalem Post he would decide within days. Overnight in Iran, explosions were reported near Bandar Abbas airport and on Qeshm Island. The provincial governor’s office said the airport “has not been hit in any way.”",
+      "unknown": "The cause of the reported explosions is unknown, and The Jerusalem Post could not verify them independently. None of the reports we read says US strikes had begun.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Axios",
+          "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "The Jerusalem Post",
+          "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait, sources tell 'Post'",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920000",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "The Jerusalem Post",
+          "title": "Explosions reportedly heard near Bandar Abbas airport, officials deny hit",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
+          "published_at": "2027-01-01",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W018",
+      "slug": "hormuz-22-vessels-december",
+      "event_date": "2026-12-31",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "civilian_infrastructure",
+      "label": "Strait of Hormuz",
+      "headline": "At least 22 vessels were struck in the Strait of Hormuz in December",
+      "summary": "The US-led Joint Maritime Information Center counted 22 vessels hit since December 1, including six between December 26 and 29. One crew member of the bulk carrier Ocean Freedom died. The center rates the threat as severe and expects attacks to continue at a similar pace. About 39 ships a day crossed with US help from December 27 to 30, against a 2025 average of about 138 transits a day.",
+      "unknown": "Iran’s navy says 13 tankers caught fire over two nights after hitting mines. No outside authority has confirmed that, and official reports attribute the recorded strikes to projectiles.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "title": "Joint Maritime Information Center Counts 22 Ships Struck in Hormuz in December",
+          "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "At least 22 vessels hit in Strait of Hormuz attacks since December began",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-22-vessels-hit-strait-hormuz-attacks-december-began",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Count reported"
+    },
+    {
+      "id": "W019",
+      "slug": "houthis-saudi-red-sea-ports",
+      "event_date": "2026-12-30",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Yemen / Saudi Arabia",
+      "headline": "Houthis tell ships to leave seven Saudi Red Sea ports; tanker hit at Jazan refinery",
+      "summary": "A Houthi-run office told shipping companies on December 30 to evacuate ports including Jeddah, Yanbu and Jazan or risk attack. The same day, the UK’s maritime agency said an unidentified projectile struck a tanker at the Jazan refinery. Its crew was reported safe. The Houthis called their campaign retaliation for Saudi-led strikes on Yemeni ports and oil sites.",
+      "unknown": "The Houthis did not specifically claim the tanker strike. Saudi Arabia had not confirmed the group’s claimed attacks on energy sites and an airport. The reports do not say whether the ports have closed.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Reuters via Baird Maritime",
+          "title": "Tanker hit at Jazan Aramco refinery as Saudi authorities clear threat",
+          "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat",
+          "published_at": "2026-12-30",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Splash247",
+          "title": "Houthis demand evacuation of Saudi Red Sea ports",
+          "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+          "published_at": "2026-12-30",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+          "published_at": "2026-12-30",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W020",
+      "slug": "zaporizhzhia-power-lost-twice",
+      "event_date": "2026-12-30",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "civilian_infrastructure",
+      "label": "Nuclear plant / Ukraine",
+      "headline": "Zaporizhzhia nuclear plant loses all outside power twice in one day",
+      "summary": "The Russian-occupied plant ran on emergency diesel generators for more than two hours on two occasions on December 30, according to Ukraine’s nuclear operator, Energoatom. The IAEA said all four standby generators started as expected in the first outage. All six reactors are shut down but still need electricity for cooling.",
+      "unknown": "The plant depends on a single working power line. Energoatom counts 20 complete losses of outside power this year. The report we read includes no comment on the second outage from the IAEA or the plant’s Russian management, which said safety limits were not breached in the first.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "title": "Ukraine Says Occupied Zaporizhzhia Nuclear Plant Lost Outside Power Twice in a Day",
+          "url": "https://thedefensepost.com/2026/12/31/ukraine-zaporizhzhia-nuclear-plant-power/",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "UNN",
+          "title": "The Zaporizhzhia Nuclear Power Plant lost all external power twice in one day",
+          "url": "https://unn.ua/en/news/the-zaporizhzhia-nuclear-power-plant-lost-all-external-power-twice-in-one-day",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W021",
+      "slug": "us-intelligence-cuba-missiles",
+      "event_date": "2026-12-31",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Cuba",
+      "headline": "US intelligence has not found the Cuban missile program Trump cited, sources tell Reuters",
+      "summary": "Three people familiar with the findings said US agencies have not determined that Cuba is developing or testing missiles able to reach the US mainland. President Trump gave such weapons as a reason for the December 28 strikes on Havana. A CIA spokesperson said the agency supplied intelligence supporting the strikes but did not directly address a missile program. AP reported more Cuban troops in Havana and tanks at key sites.",
+      "unknown": "The sources are unnamed, and some experts said classified evidence could exist. The White House did not respond to Reuters.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Reuters via The Korea Times",
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "url": "https://www.koreatimes.co.kr/world/20270101/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+          "published_at": "2027-01-01",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Associated Press via KSAT",
+          "title": "Cuban military increases Havana presence days after Trump ordered strikes",
+          "url": "https://www.ksat.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Report published"
+    },
+    {
+      "id": "W022",
+      "slug": "mers-urumqi-contacts-cleared",
+      "event_date": "2026-12-31",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "MERS / China",
+      "headline": "WHO finds no secondary MERS cases among monitored contacts in Urumqi",
+      "summary": "In a December 31 update, WHO said 331 of 367 contacts had completed 14 days of observation by December 22, with no secondary cases found among them. The total remains three confirmed infections and one death. WHO described a local event similar to past clusters.",
+      "unknown": "The source of infection is still unknown and no link among the three patients has been identified. One household contact without symptoms had a positive antibody result that remains under investigation.",
+      "evidence": "official",
+      "sources": [
+        {
+          "publisher": "World Health Organization",
+          "title": "Middle East respiratory syndrome (MERS) - China",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "WHO notice published"
+    },
+    {
+      "id": "W023",
+      "slug": "kenya-declares-ebola-over",
+      "event_date": "2026-12-23",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "Ebola / Kenya and DR Congo",
+      "headline": "Kenya declares its Ebola outbreak over as Congo’s toll reaches 6,917",
+      "summary": "Kenya, with nine cases and two deaths, was declared free of Ebola on December 23. Nigeria, with one case, reached that point on December 7. In the DRC, Europe’s disease agency listed 13,759 confirmed cases and 6,917 deaths in data through December 21.",
+      "unknown": "The DRC outbreak remains active in eight provinces, so new introductions elsewhere are possible. These figures predate the holidays and count confirmed cases only.",
+      "evidence": "official",
+      "sources": [
+        {
+          "publisher": "European Centre for Disease Prevention and Control",
+          "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+          "published_at": "2026-12-23",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W024",
+      "slug": "cdc-clade-ib-mpox-sustained",
+      "event_date": "2026-12-21",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "Mpox / United States",
+      "headline": "CDC reports sustained spread of clade Ib mpox inside the United States",
+      "summary": "A December 21 health advisory counts more than 360 laboratory-confirmed cases in 31 states and Puerto Rico since November 2024, over 300 of them since June 2026. By November, most new clade Ib cases had no reported international travel. CDC says the risk to the general US population “remains low.”",
+      "unknown": "CDC has not determined whether clade Ib differs from clade II in severity.",
+      "evidence": "official",
+      "sources": [
+        {
+          "publisher": "Centers for Disease Control and Prevention",
+          "title": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States",
+          "url": "https://www.cdc.gov/han/php/notices/han00535.html",
+          "published_at": "2026-12-21",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "CDC advisory issued"
+    },
+    {
+      "id": "W025",
+      "slug": "us-petroleum-reserve-1982-low",
+      "event_date": "2026-12-25",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "emergency_procurement",
+      "label": "US oil reserve",
+      "headline": "US emergency oil reserve falls to its lowest level in records since 1982",
+      "summary": "The Strategic Petroleum Reserve held 255.7 million barrels on December 25, down about 160 million since March, according to Energy Department data reported by Stock Analysis. The drawdown is the US share of a 400-million-barrel release coordinated by the International Energy Agency. The oil was lent to companies, which must return it with extra barrels.",
+      "unknown": "Return dates vary by contract, and some repayments are not due until 2028. We relied on press accounts of the government data and did not inspect the original tables.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Stock Analysis",
+          "title": "Strategic Petroleum Reserve falls to 255.7M barrels — fourth straight weekly record low",
+          "url": "https://stockanalysis.com/news/strategic-petroleum-reserve-record-low-december-2026/",
+          "published_at": "2026-12-28",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Oklahoma Energy Today",
+          "title": "Strategic Petroleum Reserve hits record low",
+          "url": "https://okenergytoday.com/2026/12/strategic-petroleum-reserve-hits-record-low/",
+          "published_at": "2026-12-29",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Inventory date"
+    },
+    {
+      "id": "W026",
+      "slug": "north-korea-plenum-nuclear-measures",
+      "event_date": "2026-12-21",
+      "logged_at": "2026-12-31T18:48:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "North Korea",
+      "headline": "Kim says party adopted “decisive measures” to strengthen North Korea’s nuclear forces",
+      "summary": "State media reported the decision at the close of a four-day party meeting in Pyongyang. Kim Jong Un said the country’s nuclear status is not negotiable and that units with new types of weapons were ready for combat. The meeting followed a senior official’s pledge to revise the nuclear buildup.",
+      "unknown": "State media did not say what the measures are. South Korea’s unification ministry said Kim sent no specific message to Seoul or Washington.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Korea Times",
+          "title": "NK leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting",
+          "published_at": "2026-12-22",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "The Defense Post",
+          "title": "North Korea's Kim Vows to Keep Expanding Nuclear Arsenal",
+          "url": "https://thedefensepost.com/2026/12/22/north-korea-kim-nuclear-arsenal/",
+          "published_at": "2026-12-22",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Meeting closed"
     }
   ]
 }

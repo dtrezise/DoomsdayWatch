@@ -32,3 +32,7 @@ Removed the non-reading DEFCON placeholder from public indicators and future col
 ### November 16, 2026 — Dragon Covenant primary record
 
 The official unit article and matching photograph are now accessible through DVIDS. F011 cites these records. The earlier reproduced account shares the author and upstream origin. C006 remains unverified pending independent evidence of sustained capacity. [Unit article](https://www.dvidshub.net/news/printable/577612) · [Image record](https://www.dvidshub.net/image/10039783/army-tests-battlefield-temporary-interment).
+
+### December 31, 2026 — US bird flu case count (Watch log W013)
+
+The entry gave 76 human H5 cases as a 2026 total, following a press report. CDC’s situation page, last updated December 4, 2026, counts 76 cases since February 2024. The entry now states the cumulative period and cites CDC. The reported 2026 death is unchanged. [CDC situation summary](https://www.cdc.gov/bird-flu/situation-summary/index.html).
