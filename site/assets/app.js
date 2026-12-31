@@ -1,26 +1,28 @@
 (() => {
-  const cards = [...document.querySelectorAll('[data-finding]')];
-  const search = document.querySelector('#search');
-  const sector = document.querySelector('#sector');
-  function filter() {
-    const q = (search?.value || '').toLowerCase().trim();
-    let count = 0;
-    cards.forEach(card => {
-      const show = (!q || card.textContent.toLowerCase().includes(q)) && (!sector?.value || card.dataset.sector === sector.value);
-      card.hidden = !show;
-      if (show) count++;
+  // Filter the log by sector.
+  const filters = [...document.querySelectorAll('[data-filter]')];
+  const count = document.querySelector('#filter-count');
+  const countNote = count?.textContent;
+  function applyFilter(key) {
+    filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === key)));
+    let shown = 0;
+    document.querySelectorAll('.log .entry').forEach(entry => {
+      entry.hidden = Boolean(key) && entry.dataset.sector !== key;
+      if (!entry.hidden) shown++;
     });
-    const result = document.querySelector('#filter-count');
-    if (result) result.textContent = `${count} ${count === 1 ? 'story' : 'stories'} shown`;
-    const empty = document.querySelector('#no-results');
-    if (empty) empty.hidden = count > 0;
+    document.querySelectorAll('.log .day').forEach(day => { day.hidden = !day.querySelector('.entry:not([hidden])'); });
+    if (count) count.textContent = key ? `${shown} ${shown === 1 ? 'entry' : 'entries'} shown below the lead story.` : countNote;
   }
-  search?.addEventListener('input', filter);
-  sector?.addEventListener('change', filter);
-  if (sector) {
-    const requested = new URLSearchParams(location.search).get('sector');
-    if ([...sector.options].some(option => option.value === requested)) sector.value = requested;
-    filter();
+  filters.forEach(button => button.addEventListener('click', () => applyFilter(button.dataset.filter)));
+  // A timeline link must reach its entry even when a filter hides it.
+  document.querySelectorAll('a[href^="#watch-"]').forEach(link => link.addEventListener('click', () => {
+    if (document.querySelector(link.getAttribute('href'))?.hidden) applyFilter('');
+  }));
+  // Say so plainly when a scheduled review has been missed.
+  const updated = document.querySelector('[data-updated]');
+  if (updated && Date.now() - Date.parse(updated.dataset.updated) > 26 * 3600000) {
+    updated.classList.add('overdue');
+    updated.querySelector('.cadence').textContent = 'Update overdue. Recent events may be missing.';
   }
   const dialog = document.querySelector('#share-dialog');
   const text = document.querySelector('#share-text');
@@ -83,7 +85,11 @@ if (watchLinks.length && 'IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {
     entries.filter(e => e.isIntersecting).forEach(entry => {
       watchLinks.forEach(link => {
-        if (link.dataset.watchLink === entry.target.dataset.watchStory) link.setAttribute('aria-current', 'true');
+        if (link.dataset.watchLink === entry.target.dataset.watchStory) {
+          link.setAttribute('aria-current', 'true');
+          const track = link.parentElement;
+          track.scrollTo({left: link.offsetLeft - track.offsetLeft - 24});
+        }
         else link.removeAttribute('aria-current');
       });
     });

@@ -68,3 +68,13 @@ GitHub-hosted runners were verified to receive DHS 403 responses on November 2, 
 A narrow local Codex fallback, `doomsday-watch-daily-indicator-refresh`, runs daily at 8:30 a.m. America/New_York, separately from the weekly investigation. It checks only the indicators, archives evidence, validates, publishes qualifying snapshots and verifies Pages. Its notification policy is failures only. Like the weekly task, it requires the computer on and the app running; missed local runs are not represented as successful checks. It uses Codex plan/agentic allowance rather than a separately billed external model API. No source API key is needed. Official scheduling requirements: https://learn.chatgpt.com/docs/automations .
 
 On November 2, 2026 the DEFCON placeholder was removed from collection and public presentation at editorial direction. The compact expandable official-alert directory covers US EAS/WEA (FEMA archive), Japan J-Alert, South Korea Safe Korea, Shanghai’s documented warning framework and NWS API documentation. These are inspected sources, not five new live national-level badges. The IPAWS archive is delayed 24 hours; request-based live feed access is distinct from the public archive. Japan’s overview contains sample/test messages. Safe Korea English text carries an automated-translation caveat. Shanghai rules cannot establish a China-wide current warning. Directory sources are included in publication link verification and must pass the build gate.
+
+## Redesign and Watch log, December 31, 2026
+
+The homepage now runs in this order: published indicators with the Doomsday Clock dial, the lead development, the sticky timeline, the sector-filtered log, then the investigations as cards. Full investigation text lives on each finding's permanent page; the homepage card keeps its anchor, references and share control. The log is described in WATCH_LOG.md and validated by `scripts/dispatches.py`.
+
+Type is Barlow Condensed for headlines and Public Sans for text, self-hosted under the SIL Open Font License in `site/assets/fonts/`. Share cards are regenerated with `scripts/generate_share_cards.py`, which needs Pillow, fonttools and brotli.
+
+Every push and scheduled deployment now refreshes the indicators, so a content update cannot replace a newer indicator reading with the committed snapshot. This supersedes the earlier statement that push builds publish the committed snapshot unchanged. A blocked source still falls back to its last verified value with its original timestamp and expiry.
+
+The twice-daily review runs as a cloud task and does not depend on a local computer. The earlier local Codex schedules are superseded.

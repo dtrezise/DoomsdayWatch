@@ -13,6 +13,10 @@ from xml.etree.ElementTree import Element, SubElement, tostring
 from validate import ROOT, validate
 from refresh_status import display_indicator, SPECS
 from zoneinfo import ZoneInfo
+import math
+import dispatches as watchlog
+
+EASTERN = ZoneInfo('America/New_York')
 
 SECTORS = {
  'military_logistics': ('Military logistics', 'Exercises, transport, activation and actual utilization.'),
@@ -154,6 +158,8 @@ class Site:
         self.investigations = json.loads((root/'site/investigations.json').read_text())
         self.by_id = {f['id']:f for f in self.findings}
         self.routes = []
+        self.log = watchlog.load(root)
+        self.entries = self.log['entries']
 
     def href(self, path=''):
         return self.base + '/' + path.lstrip('/')
@@ -177,7 +183,7 @@ class Site:
     def heading(self, title, desc, label='Reporting'):
         return f'<header class="page-heading"><p class="eyebrow">{esc(label)}</p><h1>{esc(title)}</h1><p class="dek">{esc(desc)}</p></header>'
 
-    def page(self, route, title, description, body, active='', image='assets/share.png'):
+    def page(self, route, title, description, body, active='', image='assets/share.png', lead=''):
         cfg = self.config
         canonical = self.absolute(route)
         content = f'''<!doctype html>
@@ -187,13 +193,12 @@ class Site:
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}">
 <meta property="og:image" content="{esc(self.asset_absolute(image))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(title)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{esc(self.asset_absolute(image))}">
-<link rel="icon" href="{self.href('assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{self.asset_href('assets/style.css')}">
+<meta name="theme-color" content="#121416"><link rel="preload" href="{self.href('assets/fonts/barlow-condensed-latin-700-normal.woff2')}" as="font" type="font/woff2" crossorigin><link rel="icon" href="{self.href('assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{self.asset_href('assets/style.css')}">
 <link rel="alternate" type="application/atom+xml" title="Doomsday Watch reporting" href="{self.href('feed.xml')}"><script defer src="{self.asset_href('assets/app.js')}"></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="edition-bar wrap"><span>Independent reporting</span><span>Security · Infrastructure · Civil preparedness</span><time datetime="{esc(cfg['research_cutoff'])}">{esc(date_label(cfg["research_cutoff"]))} edition</time></div>
-<header class="masthead wrap"><a class="brand" href="{self.href()}"><span class="brand-name">Doomsday Watch<span>{esc(cfg["subtitle"])}</span></span></a>{self.status_panel()}</header>
-<main id="main" class="wrap">{body}</main>
-<footer><div class="wrap footer-main"><div><a class="footer-brand" href="{self.href()}">Doomsday Watch</a><p>Independent reporting on preparedness, security and resilience.</p></div><div class="footer-links"><a href="{self.href('methods/')}">Methods</a><a href="{self.href('sources/')}">Source registry</a><a href="{self.href('corrections/')}">Corrections</a><a href="{self.href('about/')}">About the publication</a><a href="{self.href('feed.xml')}">RSS / Atom</a></div></div><div class="wrap footer-note"><p>The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.</p><a href="{esc(cfg['repository'])}">Public research repository ↗</a></div></footer>
+<header class="masthead"><div class="wrap masthead-inner"><a class="brand" href="{self.href()}"><span class="brand-name">Doomsday Watch</span><span class="brand-line">{esc(cfg["subtitle"])}</span></a><p class="updated" data-updated="{esc(self.log['updated_at'])}"><span>Updated <time datetime="{esc(self.log['updated_at'])}">{esc(self.stamp(self.log['updated_at']))}</time></span><span class="cadence">Reviewed twice daily, morning and evening Eastern</span></p></div></header>
+{lead}<main id="main" class="wrap">{body}</main>
+<footer><div class="wrap footer-main"><div><a class="footer-brand" href="{self.href()}">Doomsday Watch</a><p>Independent reporting on preparedness, security and resilience. Not a government warning service. In an emergency, follow your local authorities.</p></div><div class="footer-links"><a href="{self.href('methods/')}">Methods</a><a href="{self.href('sources/')}">Source registry</a><a href="{self.href('corrections/')}">Corrections</a><a href="{self.href('about/')}">About the publication</a><a href="{self.href('feed.xml')}">RSS / Atom</a></div></div><div class="wrap footer-note"><p>The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.</p><a href="{esc(cfg['repository'])}">Public research repository ↗</a></div></footer>
 <dialog id="share-dialog" aria-labelledby="share-title"><div class="dialog-top"><p class="eyebrow">Share this story</p><button type="button" id="close-share" class="dialog-close" aria-label="Close share composer">×</button></div><h2 id="share-title">Share story</h2><label for="share-text">Suggested post · edit before sharing</label><textarea id="share-text" rows="8"></textarea><div class="actions"><button class="primary" id="copy-post" type="button">Copy post</button><button class="button secondary" id="copy-link" type="button">Copy link</button><button class="button secondary" id="native-share" type="button">Share…</button></div><div class="share-destinations"><a data-destination="email">Email</a><a data-destination="facebook" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a data-destination="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div><p class="message" id="share-message" role="status"></p><p class="subtle">Social previews use the published headline and image. Custom text may need to be pasted into your post.</p></dialog>
 </body></html>'''
         path = self.out/route/'index.html' if route else self.out/'index.html'
@@ -228,6 +233,66 @@ class Site:
             return f'''<article class="story-card lead" data-finding data-sector="{f['sector']}"><p class="eyebrow">{esc(f['kicker'])} <span>/ {esc(f['format'])}</span></p><h2><a href="{self.href('findings/'+f['id']+'/')}">{esc(f['title'])}</a></h2>{self.photo(f['image_id'],eager=True)}<p class="story-dek">{esc(f['summary'])}</p><div class="story-meta"><time datetime="{f['published_at']}">{esc(date_label(f['published_at']))}</time>{self.share(f)}</div>{self.references(self.source_ids(f),f['id'],f['image_id'])}</article>'''
         return f'''<article class="story-card {layout}" data-finding data-sector="{f['sector']}">{self.photo(f['image_id'])}<div class="story-copy"><p class="eyebrow">{esc(f['kicker'])} <span>/ {esc(f['format'])}</span></p><h3><a href="{self.href('findings/'+f['id']+'/')}">{esc(f['title'])}</a></h3><p class="story-dek">{esc(f['summary'])}</p><div class="story-meta"><time datetime="{f['published_at']}">{esc(date_label(f["published_at"]))}</time>{self.share(f)}</div>{self.references(self.source_ids(f),f['id'],f['image_id'])}</div></article>'''
 
+    def stamp(self, value):
+        moment = datetime.fromisoformat(value).astimezone(EASTERN)
+        return moment.strftime('%b ') + str(moment.day) + moment.strftime(', %Y, ') + str(moment.hour % 12 or 12) + moment.strftime(':%M %p ET')
+
+    def dispatch_route(self, e):
+        return f"watch/{e['event_date']}-{e['slug']}/"
+
+    def dispatch_share(self, e):
+        payload = dict(title=e['headline'], summary=e['summary'], status=watchlog.EVIDENCE[e['evidence']],
+                       boundary=e['unknown'], url=self.absolute(self.dispatch_route(e)))
+        return f'<button type="button" class="share-trigger" data-share="{esc(json.dumps(payload))}">Share</button>'
+
+    def dispatch_meta(self, e, dated=True):
+        note = esc(e['date_note']) + ' ' if e.get('date_note') else ''
+        return f'<p class="entry-meta"><span class="evidence {e["evidence"]}">{watchlog.EVIDENCE[e["evidence"]]}</span><span>{esc(SECTORS[e["sector"]][0])}</span>'+(f'<span>{note}<time datetime="{e["event_date"]}">{esc(date_label(e["event_date"]))}</time></span>' if dated or note else '')+'</p>'
+
+    def dispatch_sources(self, e):
+        rows = ''.join(f'<li><a href="{esc(s["url"])}" rel="noreferrer">{esc(s["title"])}</a><span>{esc(s["publisher"])}'
+                       + (f', {esc(date_label(s["published_at"]))}' if s.get('published_at') else '')
+                       + f'. Read {esc(date_label(s["read_on"]))}.</span></li>' for s in e['sources'])
+        return f'<ul class="entry-sources">{rows}</ul>'
+
+    def dispatch_article(self, e, level=3):
+        link = self.href(self.dispatch_route(e))
+        n = len(e['sources'])
+        return f'''<article class="entry" id="watch-{e['id']}" data-watch-story="{e['id']}" data-sector="{e['sector']}">{self.dispatch_meta(e, level < 4)}<h{level}><a href="{link}">{esc(e['headline'])}</a></h{level}><p>{esc(e['summary'])}</p><p class="unknown"><strong>What isn’t established</strong> {esc(e['unknown'])}</p><div class="entry-foot"><details class="references"><summary>{n} source{'s' if n != 1 else ''}</summary>{self.dispatch_sources(e)}</details>{self.dispatch_share(e)}</div></article>'''
+
+    def watch_log(self, entries):
+        days = {}
+        for e in entries:
+            days.setdefault(e['event_date'], []).append(e)
+        return ''.join(f'<section class="day"><h3 class="day-label"><time datetime="{d}"><b>{date.fromisoformat(d).day}</b><span>{date.fromisoformat(d).strftime("%B")}<br>{date.fromisoformat(d).year}</span></time></h3><div class="day-entries">'
+                       + ''.join(self.dispatch_article(e, 4) for e in group) + '</div></section>' for d, group in days.items())
+
+    def sector_board(self):
+        rows = f'<button type="button" class="sector" data-filter="" aria-pressed="true"><span>All sectors</span><b>{len(self.entries)}</b></button>'
+        for key, (name, _) in SECTORS.items():
+            n = sum(e['sector'] == key for e in self.entries)
+            rows += f'<button type="button" class="sector" data-filter="{key}" aria-pressed="false"{"" if n else " disabled"}><span>{esc(name)}</span><b>{n}</b></button>'
+        return f'<div class="sectors" role="group" aria-label="Filter the log by sector">{rows}</div><p class="sector-note" id="filter-count" role="status">Counts are log entries, not a measure of risk.</p>'
+
+    def clock_dial(self, value):
+        """Final quarter-hour of the clock face, with the hand at the published setting."""
+        match = re.search(r'(\d+)\s*(second|minute)', value)
+        cx, cy, r = 300, 300, 270
+        def point(seconds, radius):
+            angle = math.radians(-seconds * 0.1)
+            return f'{cx + radius * math.sin(angle):.1f}', f'{cy - radius * math.cos(angle):.1f}'
+        marks = ''
+        for minute in range(16):
+            major = minute % 5 == 0
+            (x1, y1), (x2, y2) = point(minute * 60, r), point(minute * 60, r - (34 if major else 16))
+            marks += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="{"major" if major else "minor"}"/>'
+        hand = ''
+        if match:
+            seconds = int(match[1]) * (60 if match[2] == 'minute' else 1)
+            x, y = point(seconds, r - 44)
+            hand = f'<line x1="{cx}" y1="{cy}" x2="{x}" y2="{y}" class="hand"/>'
+        return f'<svg class="dial" viewBox="20 20 292 292" aria-hidden="true">{marks}{hand}<circle cx="{cx}" cy="{cy}" r="9" class="pivot"/></svg>'
+
     def event_date(self,finding):
         return finding.get('event_date') or min(self.events[self.claims[cid]['event_id']]['event_date'] for cid in finding['claim_ids'])
 
@@ -236,8 +301,8 @@ class Site:
         return '<aside class="watch-notes" aria-label="Investigation watch criteria"><p class="eyebrow">On our watch</p><p>'+esc(f['watch_reason'])+'</p><h3>Historical comparison</h3><p>'+esc(f['baseline_note'])+'</p><h3>Next records to watch</h3><p>'+esc(f['change_trigger'])+'</p><span class="watch-status">'+esc(f['watch_status'])+'</span></aside>'
 
     def watch_article(self,f,eager=False):
-        text=''.join('<section><h3>'+esc(section['heading'])+'</h3>'+''.join('<p>'+esc(p)+'</p>' for p in section['paragraphs'])+'</section>' for section in f['sections'])
-        return f'''<article class="watch-story" id="watch-{f['id']}" data-watch-story="{f['id']}"><header><p class="eyebrow">{esc(f['kicker'])} / {esc(f['format'])}</p><h2><a href="{self.href('findings/'+f['id']+'/')}">{esc(f['title'])}</a></h2><p class="story-dek">{esc(f['summary'])}</p><div class="story-meta"><span>{esc(f.get("event_label", "Event"))}: <time datetime="{self.event_date(f)}">{esc(date_label(self.event_date(f)))}</time></span><span>Reported {esc(date_label(f['published_at']))}</span>{self.share(f)}</div></header><div class="watch-story-layout"><div>{self.photo(f['image_id'],full=True,eager=eager)}</div><div class="prose watch-copy">{text}{self.watch_notes(f)}{self.references(self.source_ids(f),'watch-'+f['id'],f['image_id'],f)}<a class="text-link" href="{self.href('findings/'+f['id']+'/')}">Story permalink & sharing →</a></div></div></article>'''
+        link=self.href('findings/'+f['id']+'/')
+        return f'''<article class="watch-story" id="watch-{f['id']}" data-watch-story="{f['id']}">{self.photo(f['image_id'],eager=eager)}<div class="watch-copy"><p class="entry-meta"><span>{esc(f['kicker'])}</span><span>{esc(f.get("event_label", "Event"))} <time datetime="{self.event_date(f)}">{esc(date_label(self.event_date(f)))}</time></span></p><h3><a href="{link}">{esc(f['title'])}</a></h3><p>{esc(f['summary'])}</p><div class="entry-foot">{self.references(self.source_ids(f),'watch-'+f['id'],f['image_id'],f)}{self.share(f)}</div></div></article>'''
 
     def indicator_notes(self,item):
         note='<strong>'+esc(item['label'])+':</strong> '+esc(item['note'])
@@ -265,17 +330,17 @@ class Site:
         items=''
         for item in status['items']:
             key=item['id'];state,value=display_indicator(item,status)
-            graphic='<span class="status-glyph" aria-hidden="true">◌</span>'
+            graphic='<span class="status-glyph" aria-hidden="true"></span>'
             if key=='clock':
-                graphic='<svg class="clock-glyph" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path d="M24 9v15l-2-16M24 3v5M45 24h-5M24 45v-5M3 24h5"/></svg>'
+                graphic=self.clock_dial((item.get('last_verified') or item)['value'])
             elif state=='verified' and key=='uk':
                 level={'LOW':1,'MODERATE':2,'SUBSTANTIAL':3,'SEVERE':4,'CRITICAL':5}.get(item['value'],0)
                 graphic='<span class="status-bars" aria-hidden="true">'+''.join('<i'+(' class="on"' if n<level else '')+'></i>' for n in range(5))+'</span>'
             health='<small class="indicator-health">'+esc({'source_blocked':'Update blocked','retrieval_failed':'Update failed','needs_review':'Update needs review'}.get(item['state'],''))+'</small>' if item.get('last_verified') and item['state']!='verified' else ''
-            items+=f'<div class="indicator {esc(state)}" data-indicator="{esc(key)}">{graphic}<div><span class="indicator-label">{esc(item["label"])}</span><strong class="indicator-value">{esc(value)}</strong>{health}</div></div>'
+            items+=f'<div class="indicator {esc(state)}" data-indicator="{esc(key)}">{graphic}<div><span class="indicator-label">{esc(item["label"])}</span><strong class="indicator-value">{esc(value)}</strong>{'<span class="indicator-suffix">to midnight, the symbolic setting of the Bulletin of the Atomic Scientists</span>' if key=='clock' else ''}{health}</div></div>'
         notes=''.join('<li data-indicator-note="'+esc(i['id'])+'">'+self.indicator_notes(i)+'</li>' for i in status['items'])
         stamp=datetime.fromisoformat(status['checked_at']).astimezone(ZoneInfo('America/New_York')).strftime('%b %d, %Y, %I:%M %p %Z')
-        return f'<aside class="status-panel" aria-label="Published security indicators" data-status-url="{self.href("status.json")}"><p class="eyebrow">Published indicators</p><div class="indicator-grid">{items}</div><details class="indicator-notes"><summary>Sources, scope & freshness</summary><p>Daily source checks. Latest attempt: <time data-status-checked datetime="{esc(status["checked_at"])}">{esc(stamp)}</time>. Checks older than 36 hours are marked stale. Advisory dates and source-review deadlines can require an earlier update.</p><p>Separate systems, not a combined risk score. The Clock is a symbolic expert assessment, not a government alert or countdown. European indicators refer to individual countries. This is not a live warning service.</p><ul>{notes}</ul></details>{self.alert_directory()}</aside>'
+        return f'<aside class="status-panel wrap" aria-label="Published security indicators" data-status-url="{self.href("status.json")}"><div class="indicator-grid">{items}</div><div class="indicator-more"><details class="indicator-notes"><summary>Sources, scope & freshness</summary><p>Daily source checks. Latest attempt: <time data-status-checked datetime="{esc(status["checked_at"])}">{esc(stamp)}</time>. Checks older than 36 hours are marked stale. Advisory dates and source-review deadlines can require an earlier update.</p><p>Separate systems, not a combined risk score. The Clock is a symbolic expert assessment, not a government alert or countdown. European indicators refer to individual countries. This is not a live warning service.</p><ul>{notes}</ul></details>{self.alert_directory()}</div></aside>'
 
     def dossier_card(self, dossier):
         d=dossier
@@ -297,9 +362,18 @@ class Site:
         (self.out/'.preparedness-build').write_text('Generated public artifact; safe to rebuild.\n')
         shutil.copytree(self.root/'site/assets',self.out/'assets',dirs_exist_ok=True)
         ordered=sorted(self.findings,key=lambda f:(f['published_at'],self.event_date(f),f['id']),reverse=True)
-        timeline='<div class="watch-timeline" aria-label="Watch List event timeline"><div class="timeline-label"><strong>Watch timeline</strong><span>Event & record dates · select a story →</span></div><div class="timeline-track">'+''.join(f'<a href="#watch-{f["id"]}" data-watch-link="{f["id"]}"><time datetime="{self.event_date(f)}">{esc(date_label(self.event_date(f)))}</time><span>{esc(f["kicker"])}</span></a>' for f in sorted(self.findings,key=lambda f:(self.event_date(f),f['id'])))+'</div></div>'
-        body=self.heading('Watch List','Tracking unusual changes in military readiness, government security and private preparedness. Each report examines what changed, the historical context and the evidence needed to establish whether activity is abnormal.','Independent investigations')+timeline+'<div class="watch-stories">'+''.join(self.watch_article(f,i==0) for i,f in enumerate(ordered))+'</div>'
-        self.page('','Watch List','Independent reporting on military activity, government preparations, cyber threats and civil resilience.',body)
+        strip=[(e['event_date'],e['id'],e['label']) for e in self.entries]+[(self.event_date(f),f['id'],f['kicker']) for f in self.findings]
+        timeline='<div class="watch-timeline" aria-label="Watch List event timeline"><div class="timeline-track">'+''.join(f'<a href="#watch-{i}" data-watch-link="{i}"><time datetime="{d}">{esc(date_label(d))}</time><span>{esc(label)}</span></a>' for d,i,label in sorted(strip,reverse=True))+'</div></div>'
+        top=next(e for e in self.entries if e.get('featured'))
+        rest=[e for e in self.entries if e is not top]
+        body=f'''<section class="opening"><div class="opening-lead">{self.dispatch_article(top,2)}</div><div class="opening-side"><h1>Watch List</h1><p>A record of the events that raise or lower the risk of large-scale catastrophe, and of how governments, institutions and private actors prepare for it. Every entry names its sources and says what they leave open.</p><ul class="latest">'''+''.join(f'<li><a href="#watch-{e["id"]}"><time datetime="{e["event_date"]}">{esc(date_label(e["event_date"]).split(",")[0])}</time>{esc(e["headline"])}</a></li>' for e in rest[:5])+'</ul></div></section>'
+        body+=timeline
+        body+=f'<section class="log-section" aria-labelledby="log-title"><div class="section-head"><h2 id="log-title">The log</h2><p>Dated developments across eight sectors. <b>Official record</b> means we read the issuing agency’s own publication. <b>Press report</b> means the account is attributed to news organizations.</p></div>{self.sector_board()}<div class="log">{self.watch_log(rest)}</div></section>'
+        body+='<section class="files-section" aria-labelledby="files-title"><div class="section-head"><h2 id="files-title">Investigations</h2><p>Longer document reviews that compare a development with its history before calling it unusual.</p></div><div class="watch-stories">'+''.join(self.watch_article(f) for f in ordered)+'</div></section>'
+        self.page('','Watch List','A twice-daily record of nuclear, military, health, infrastructure and space hazards, with sources and open questions for every entry.',body,lead=self.status_panel())
+        for e in self.entries:
+            body=f'<p class="crumb"><a href="{self.href()}">Watch List</a> / {esc(e["label"])}</p><div class="single">'+self.dispatch_meta(e)+f'<h1>{esc(e["headline"])}</h1><p class="dek">{esc(e["summary"])}</p><h2>What isn’t established</h2><p>{esc(e["unknown"])}</p><h2>Sources</h2>{self.dispatch_sources(e)}<p class="entry-foot"><span>Logged {esc(self.stamp(e["logged_at"]))}</span>{self.dispatch_share(e)}</p></div>'
+            self.page(self.dispatch_route(e),e['headline'],e['summary'],body)
         # Preserve bookmarks without maintaining duplicate index pages.
         for retired in ('investigations/', 'findings/', 'timeline/'):
             path=self.out/retired/'index.html';path.parent.mkdir(parents=True,exist_ok=True)
@@ -324,7 +398,7 @@ class Site:
             ('methods/','Reporting standards','METHODOLOGY.md','How we verify records, assess claims and compare developments with earlier activity.'),
             ('corrections/','Corrections & updates','CORRECTIONS.md','Substantive corrections, qualifications and revisions to the research record.')]:
             self.page(route,title,desc,self.heading(title,desc,'Editorial standards')+'<article class="prose document-page">'+markdown((self.root/'docs'/filename).read_text())+'</article>',route)
-        assessment='''<h2>The current picture</h2><p>The reporting assembled so far has not established a shared, undisclosed imminent global threat. The coverage is limited: several operational questions remain unresolved, and complete historical comparisons are still being assembled.</p><h2>Policy history matters</h2><p>Household preparedness guidance and large military exercises have documented precedents. Our coverage also examines changes in presidential protection, private shelter projects and reports of command-aircraft activity. Each requires its own historical comparison.</p><h2>Unfinished reporting</h2><p>The investigation still needs comparable transport, procurement and delivery records across the eight research sectors. A policy announcement or contract ceiling cannot substitute for evidence of actual activity.</p><h2>What could change the assessment</h2><p>Verified operational activations, emergency deliveries or a reproducible departure from comparable earlier activity would warrant further reporting. Current astronomical and space-weather conditions have not been established by this publication.</p>'''
+        assessment='''<h2>The current picture</h2><p>The reporting assembled so far has not established a shared, undisclosed imminent global threat. The coverage is limited: several operational questions remain unresolved, and complete historical comparisons are still being assembled.</p><h2>Policy history matters</h2><p>Household preparedness guidance and large military exercises have documented precedents. Our coverage also examines changes in presidential protection, private shelter projects and reports of command-aircraft activity. Each requires its own historical comparison.</p><h2>Unfinished reporting</h2><p>The investigation still needs comparable transport, procurement and delivery records across the eight research sectors. A policy announcement or contract ceiling cannot substitute for evidence of actual activity.</p><h2>What could change the assessment</h2><p>Verified operational activations, emergency deliveries or a reproducible departure from comparable earlier activity would warrant further reporting. Dated developments since that review, including space weather, are recorded in the Watch List log and have not been combined into an overall judgment.</p>'''
         assessment+=self.references(sorted({self.claims[cid]['source_id'] for cid in public_claims}),'assessment')
         self.page('assessment/','Current assessment','The findings and outstanding questions in the preparedness investigation.',self.heading('Current assessment','A review of the reporting published in this edition.','Analysis')+'<article class="prose document-page">'+assessment+'</article>')
         about='''<h2>Our remit</h2><p>Doomsday Watch investigates how governments, institutions and private actors prepare for war, infrastructure disruption and major emergencies. Our coverage examines military logistics, emergency procurement, geopolitics, civilian infrastructure, medical readiness, financial and insurance indicators, continuity of government, and astronomical hazards.</p><h2>The reporting</h2><p>We examine public documents, follow reported developments back to their sources and compare new activity with historical records. Each published story carries source links and reporting notes. Unverified research leads are not presented as established events.</p><h2>Editorial independence</h2><p>This is an independent publication, not a government warning service. The project uses AI assistance for research organization, drafting and software development. AI output is not a source of evidence; claims require verification against underlying records.</p><h2>Corrections</h2><p>Substantive qualifications and corrections remain part of the research record. To propose a correction, identify the story or finding ID, the relevant passage and a supporting primary source through the public research repository. Keep private personal information out of public submissions.</p><h2>Privacy</h2><p>The site has no accounts, forms, analytics scripts or tracking pixels. GitHub Pages processes ordinary hosting requests under its own policies. Source and sharing destinations have their own privacy policies; social scripts are not embedded on these pages.</p><h2>Photography</h2><p>Images are obtained from the cited source organizations and credited with their reuse terms. Historical and illustrative material is identified in captions. Photographs do not establish facts beyond their documented context.</p>'''
@@ -347,9 +421,13 @@ class Site:
         feed=Element('feed',xmlns='http://www.w3.org/2005/Atom')
         SubElement(feed,'title').text='Doomsday Watch · Reporting'
         SubElement(feed,'id').text=self.absolute()
-        SubElement(feed,'updated').text=max((f['updated_at'] for f in self.findings),default=self.config['research_cutoff'])+'T12:00:00-05:00'
+        SubElement(feed,'updated').text=self.log['updated_at']
         SubElement(feed,'link',href=self.absolute('feed.xml'),rel='self');SubElement(feed,'link',href=self.absolute())
         author=SubElement(feed,'author');SubElement(author,'name').text='Doomsday Watch'
+        for e in self.entries:
+            entry=SubElement(feed,'entry');link=self.absolute(self.dispatch_route(e));SubElement(entry,'id').text=link
+            SubElement(entry,'title').text=e['headline'];SubElement(entry,'link',href=link)
+            SubElement(entry,'updated').text=e['logged_at'];SubElement(entry,'summary').text=e['summary']
         for f in sorted(self.findings,key=lambda f:(f['updated_at'],f['id']),reverse=True):
             entry=SubElement(feed,'entry');SubElement(entry,'id').text=self.absolute('findings/'+f['id']+'/')
             SubElement(entry,'title').text=f['title'];SubElement(entry,'link',href=self.absolute('findings/'+f['id']+'/'))
@@ -360,4 +438,4 @@ class Site:
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'_site');args=parser.parse_args()
     site=Site(ROOT,args.output);site.build()
-    print(f'Built {len(site.routes)} pages with {len(site.findings)} published stories in {args.output}')
+    print(f'Built {len(site.routes)} pages with {len(site.entries)} log entries and {len(site.findings)} published stories in {args.output}')

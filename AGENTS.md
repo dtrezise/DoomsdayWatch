@@ -15,3 +15,5 @@ Website editorial requirements: use direct journalistic headlines and prose. Eve
 Navigation: Watch List is the landing page, with published reports on the page and a sticky horizontal timeline to story anchors. No top menu. Preserve individual story/share URLs; do not recreate separate Home, Reporting or Timeline indexes. Methods and About belong in the footer.
 
 Publication brand: Doomsday Watch. Masthead descriptor: Government Preparations, Military Readiness, Civil Resilience. Use the current name in public titles, bylines, feed metadata and share cards.
+
+Watch log: the homepage opens with short dated entries from site/dispatches.json, updated twice daily under docs/WATCH_LOG.md. Entries need read sources, an evidence label and a stated unknown; they do not need an image or a claim record. The rules above for findings are unchanged. Each entry keeps its permanent URL under /watch/.

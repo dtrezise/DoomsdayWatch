@@ -1,0 +1,401 @@
+{
+  "updated_at": "2026-12-31T08:55:00-05:00",
+  "entries": [
+    {
+      "id": "W001",
+      "slug": "us-strikes-cuba",
+      "event_date": "2026-12-28",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Cuba",
+      "headline": "US jets bomb a Havana shipyard; Cuba cuts diplomatic ties",
+      "summary": "Four F-35s struck a site at Havana’s port before dawn on December 28. President Trump said it housed a drone and missile program that threatened the US. Cuba denied holding offensive weapons, severed its remaining diplomatic ties and ordered American diplomats out. Reuters reported no Cuban military response that day.",
+      "unknown": "AP reported that Washington had not released evidence of the drones’ capabilities or of an imminent threat. Cuba’s president reported one person injured; there is no independent damage assessment in the reports we read.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Associated Press via KPRC",
+          "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
+          "url": "https://www.click2houston.com/news/world/2026/12/28/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
+          "published_at": "2026-12-28",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Reuters via Defense News",
+          "title": "US prepared for retaliation by Cuba that never came",
+          "url": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+          "published_at": "2026-12-28",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "W002",
+      "slug": "iran-strike-decision",
+      "event_date": "2026-12-30",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Iran",
+      "headline": "Trump weighs new strikes on Iran after months of paused combat",
+      "summary": "The president met his national security team at Mar-a-Lago on December 30 to discuss renewed military action, according to Axios and The New York Times. An unnamed US official told Axios: “He hasn’t made a decision yet.” Iran International reported that Israel had put its military on high alert.",
+      "unknown": "The account of the deliberations rests on unnamed officials. The White House did not respond to AFP. No order has been reported.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Hespress with AFP",
+          "title": "Trump mulling new attacks on Iran: Axios and NYT",
+          "url": "https://en.hespress.com/152034-trump-mulling-new-attacks-on-iran-axios-and-nyt.html",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Iran International",
+          "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
+          "url": "https://www.iranintl.com/en/202612311624",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W003",
+      "slug": "ukraine-new-year-ceasefire",
+      "event_date": "2026-12-31",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Russia / Ukraine",
+      "headline": "Russia and Ukraine begin a two-day New Year ceasefire",
+      "summary": "The truce runs from 12:01 a.m. on December 31 to 12:01 a.m. on January 2, Moscow time. Another pause is planned for January 6 to 8, alongside large prisoner exchanges. Hours before it began, Russian strikes cut power and water in parts of Kyiv and four other regions.",
+      "unknown": "Each side accused the other of breaking the Christmas truce a week earlier. AP reported no breakthrough on the main issues blocking a wider settlement.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Meduza",
+          "title": "Russia and Ukraine begin two-day New Year’s ceasefire",
+          "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Associated Press via WDIV",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W004",
+      "slug": "finland-shoots-down-kh-101",
+      "event_date": "2026-12-23",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Russia / Finland",
+      "headline": "Finland shoots down a Russian cruise missile over its own territory",
+      "summary": "Finnish fighters destroyed a Kh-101 on December 23 after it crossed the eastern border. In a December 28 call with President Stubb, Vladimir Putin acknowledged the incursion and blamed a technical malfunction. Stubb said there was “no reason to believe” it was deliberate.",
+      "unknown": "Finnish investigators are still examining the wreckage to establish the intended destination. Accounts differ on whether Putin apologized: Stubb says he did, while CBS noted that his public words stopped short.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Stars and Stripes",
+          "title": "Putin offers rare apology to Finland over missile incursion, Finnish president says",
+          "url": "https://www.stripes.com/theaters/europe/2026-12-29/putin-apology-finland-missile-incursion-23893351.html",
+          "published_at": "2026-12-29",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Putin acknowledges missile crossed into Finland in rare admission",
+          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+          "published_at": "2026-12-29",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W005",
+      "slug": "mers-urumqi",
+      "event_date": "2026-12-20",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "MERS / China",
+      "headline": "WHO reports three MERS cases in Urumqi with no known common source",
+      "summary": "China notified WHO on December 18 of three laboratory-confirmed infections, one of them fatal. None of the patients reported travel outside the city, and no camel exposure has been identified. WHO counted 367 contacts and said no secondary cases had been found so far.",
+      "unknown": "The source of infection is undetermined, and WHO said undetected transmission “cannot be excluded at this time.” This is not a declared pandemic, despite headlines to that effect. WHO advises against travel restrictions.",
+      "evidence": "official",
+      "sources": [
+        {
+          "publisher": "World Health Organization",
+          "title": "Middle East respiratory syndrome (MERS) - China",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+          "published_at": "2026-12-20",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "World Health Organization",
+          "title": "Statement of the Technical Advisory Group on Virus Evolution on MERS-coronavirus",
+          "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
+          "published_at": "2026-12-24",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "WHO notice published"
+    },
+    {
+      "id": "W006",
+      "slug": "ebola-drc-6710-deaths",
+      "event_date": "2026-12-18",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "Ebola / DR Congo",
+      "headline": "Congo’s largest recorded Ebola outbreak passes 6,700 deaths",
+      "summary": "WHO counted 13,392 confirmed cases of Bundibugyo virus disease and 6,710 deaths as of December 15, including 501 deaths since its December 4 notice. It rates the risk as very high in the DRC, high in Kenya and Nigeria, and low for other countries.",
+      "unknown": "These are confirmed cases only. WHO says transmission “remains sustained across several affected provinces.”",
+      "evidence": "official",
+      "sources": [
+        {
+          "publisher": "World Health Organization",
+          "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+          "published_at": "2026-12-18",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "WHO notice published"
+    },
+    {
+      "id": "W007",
+      "slug": "china-warheads-pentagon-report",
+      "event_date": "2026-12-29",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "military_logistics",
+      "label": "China / Nuclear forces",
+      "headline": "Pentagon puts China’s warhead stockpile “in the 600s”",
+      "summary": "The annual China Military Power Report, released December 29, describes only slight stockpile growth in 2025. It also says China has continued to “aggressively expand and modernize” its nuclear arsenal since 2020. Reaching 1,000 warheads by 2030 would now take more than 100 a year.",
+      "unknown": "These are US estimates, and the report does not say whether the slowdown was planned. We could not open the original PDF and are relying on The Defense Post’s account of it.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "title": "Pentagon Says China’s Nuclear Warhead Stockpile Still ‘in the 600s’",
+          "url": "https://thedefensepost.com/2026/12/30/china-nuclear-warhead-stockpile/",
+          "published_at": "2026-12-30",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Report released"
+    },
+    {
+      "id": "W008",
+      "slug": "hormuz-war-risk-premium",
+      "event_date": "2026-12-21",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "financial_insurance",
+      "label": "Shipping insurance",
+      "headline": "Cost of insuring a Hormuz transit rises to about 7% of a ship’s value",
+      "summary": "War-risk premiums climbed from roughly 5% in recent weeks after further attacks on vessels, a broker at McGill and Partners told Bloomberg. At that rate, covering a $100 million tanker costs about $7 million. Oil shipments from the region were still near pre-war levels in early December.",
+      "unknown": "These are broker quotations, not settled prices. Some regular operators pay a quarter to a third of the headline rate.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Bloomberg via Insurance Journal",
+          "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+          "url": "https://www.insurancejournal.com/news/international/2026/12/21/896623.htm",
+          "published_at": "2026-12-21",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Report published"
+    },
+    {
+      "id": "W009",
+      "slug": "doe-december-grid-orders",
+      "event_date": "2026-12-30",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "civilian_infrastructure",
+      "label": "US power grid",
+      "headline": "Energy Department lists eight emergency power orders for December",
+      "summary": "The orders cover generating plants in Washington, Tennessee, Indiana, Colorado and Minnesota, plus the power systems of Guam and the US Virgin Islands. The latest, issued December 30, keeps four units available at a St. Thomas plant until March 29.",
+      "unknown": "An order is a legal instruction, not evidence of a blackout. Centralia’s order, for example, extends a chain of earlier ones, so eight orders do not mean eight new emergencies.",
+      "evidence": "official",
+      "sources": [
+        {
+          "publisher": "US Department of Energy",
+          "title": "2026 DOE 202(c) Orders",
+          "url": "https://www.energy.gov/ceser/2026-doe-202c-orders",
+          "published_at": "2026-12-30",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Latest order issued"
+    },
+    {
+      "id": "W010",
+      "slug": "north-korea-revises-nuclear-goals",
+      "event_date": "2026-12-15",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "North Korea / Japan",
+      "headline": "North Korea says it will revise its nuclear buildup and calls Japan a target",
+      "summary": "Senior party official Kim Jong Sik said Pyongyang would raise further measures at a year-end party meeting, state media reported. He called Japan an “important target” after Tokyo deployed high-speed glide projectiles in Hokkaido. North Korea had launched ballistic missiles on two consecutive days the week before.",
+      "unknown": "State media gave no numbers or timetable. The report does not show any change in deployed forces.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Reuters via KELO",
+          "title": "North Korea to revise nuclear buildup plans, names Japan as target",
+          "url": "https://kelo.com/2026/12/14/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target/",
+          "published_at": "2026-12-14",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "KCNA statement"
+    },
+    {
+      "id": "W011",
+      "slug": "sarmat-combat-duty-claim",
+      "event_date": "2026-12-13",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "military_logistics",
+      "label": "Russia / Nuclear forces",
+      "headline": "Putin says the Sarmat missile is on combat duty",
+      "summary": "In remarks reported by TASS on December 13, Putin said Russia had placed its new heavy intercontinental missile on duty “just a couple of months ago.” In May, his missile forces commander had said the first regiment would be ready by the end of the year.",
+      "unknown": "There is no independent confirmation in the reports we read. The outlet Astra has counted at least 10 similar announcements since 2021, and the program has a record of failed tests.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Kyiv Independent",
+          "title": "Russia’s ‘most powerful missile’ Sarmat enters active service, Putin claims",
+          "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
+          "published_at": "2026-12-13",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Janes",
+          "title": "Putin claims Sarmat ICBM is on combat duty",
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/putin-claims-sarmat-icbm-is-on-combat-duty",
+          "published_at": "",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Remarks reported"
+    },
+    {
+      "id": "W012",
+      "slug": "nipah-telangana",
+      "event_date": "2026-12-19",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "Nipah / India",
+      "headline": "Nipah virus kills five in an Indian state with no earlier recorded cases",
+      "summary": "WHO reported seven confirmed infections in Telangana’s Jagtial and Karimnagar districts as of December 16. Five of the patients died. All were adults aged 25 to 52.",
+      "unknown": "WHO assesses the risk as low at the national, regional and global levels.",
+      "evidence": "official",
+      "sources": [
+        {
+          "publisher": "World Health Organization",
+          "title": "Nipah virus infection - India",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+          "published_at": "2026-12-19",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "WHO notice published"
+    },
+    {
+      "id": "W013",
+      "slug": "h5n1-first-us-death-2026",
+      "event_date": "2026-12-16",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "H5N1 / United States",
+      "headline": "Washington state records the first US bird flu death of 2026",
+      "summary": "The patient was infected by cows at a dairy farm and had underlying health problems, Healio reported. CDC had counted 76 human cases nationwide this year as of December 4, most of them linked to dairy herds and poultry farms.",
+      "unknown": "The report does not describe spread between people. We have not yet inspected the CDC and state records behind these figures.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Healio",
+          "title": "Early seasonal flu surge renews concern over bird flu",
+          "url": "https://www.healio.com/news/infectious-disease/20261216/early-seasonal-flu-surge-renews-concern-over-bird-flu",
+          "published_at": "2026-12-16",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Report published"
+    },
+    {
+      "id": "W014",
+      "slug": "new-years-day-cme",
+      "event_date": "2026-12-29",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "astronomical_hazards",
+      "label": "Space weather",
+      "headline": "A solar eruption may graze Earth on New Year’s Day",
+      "summary": "A filament eruption on December 29 sent material into space at an estimated 1,144 km/s. NASA modeling puts a possible glancing encounter near 7 a.m. Eastern on January 1, give or take seven hours. NOAA expects most of it to miss, with activity below storm level.",
+      "unknown": "Arrival times for eruptions like this are uncertain. Nothing in the forecast points to grid or communications damage.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Watchers",
+          "title": "Fast CME could graze Earth on New Year’s Day, G1 storm warning",
+          "url": "https://watchers.news/2026/12/30/cme-glancing-blow-g1-geomagnetic-storm/",
+          "published_at": "2026-12-30",
+          "read_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "W015",
+      "slug": "us-nuclear-testing-policy-unclear",
+      "event_date": "2026-12-08",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Nuclear testing",
+      "headline": "Congress’s researchers say US nuclear testing policy remains unclear",
+      "summary": "President Trump suggested in late 2025 that the US could restart nuclear tests. A December 8 Congressional Research Service report says it “remains unclear what change of policy, if any, has taken place.” Energy officials told Congress in 2026 there were “no technical reasons” to resume explosive testing.",
+      "unknown": "The voluntary US moratorium dates from 1992. The report documents uncertainty over policy, not preparation for a specific test.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "USNI News",
+          "title": "Report to Congress on U.S. Nuclear Weapons Tests",
+          "url": "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2",
+          "published_at": "2026-12-10",
+          "read_on": "2026-12-31"
+        }
+      ],
+      "date_note": "Report dated"
+    },
+    {
+      "id": "W016",
+      "slug": "poland-three-cruise-missiles",
+      "event_date": "2026-11-20",
+      "logged_at": "2026-12-31T08:55:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Russia / Poland",
+      "headline": "Three Russian cruise missiles enter Poland; NATO sends a radar plane",
+      "summary": "Prosecutors found Kh-101 fragments at three crash sites in southeastern Poland after the November 20 incursion. NATO’s council met and the alliance agreed to forward-deploy an AWACS aircraft. Its spokesperson said Russia “bears full responsibility.”",
+      "unknown": "Poland did not invoke Article 4. Secretary General Mark Rutte said on November 23 that intent had not been established. No injuries were reported.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "title": "NATO deploys AWACS after Russian incursions into Poland",
+          "url": "https://www.aerotime.aero/articles/nato-awacs-deployment-poland-russian-missile-incursion",
+          "published_at": "",
+          "read_on": "2026-12-31"
+        },
+        {
+          "publisher": "Stars and Stripes",
+          "title": "NATO’s restraint could embolden Russia, former intelligence chief warns",
+          "url": "https://www.stripes.com/theaters/europe/2026-12-31/nato-russia-hybrid-conflict-23910386.html",
+          "published_at": "2026-12-31",
+          "read_on": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
