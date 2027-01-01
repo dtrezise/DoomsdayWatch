@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:48:00-05:00",
+  "updated_at": "2027-01-01T06:47:00-05:00",
   "entries": [
     {
       "id": "W001",
@@ -689,6 +689,295 @@
         }
       ],
       "date_note": "Meeting closed"
+    },
+    {
+      "id": "W027",
+      "slug": "five-states-cyber-emergencies",
+      "event_date": "2026-12-31",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "civilian_infrastructure",
+      "label": "Cyberattacks / US states",
+      "headline": "Virginia becomes the fifth US state in December to declare a cyberattack emergency",
+      "summary": "Governor Abigail Spanberger’s December 31 order activates National Guard members for cyber work and authorizes emergency procurement. It followed December 24 and 25 attacks on systems used by the state’s social services and wildlife agencies. Maryland, Missouri, Kansas and Wyoming issued earlier orders, CBS News reported. At least 17 states’ unemployment systems were hit in December, according to the Associated Press as cited by CBS, leaving thousands of people unable to collect benefits.",
+      "unknown": "No attacker has been publicly identified. Officials say AI tools made the attacks faster and harder to stop, but the reports we read include no technical evidence. The number of Virginians whose data was exposed is not known.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
+          "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+          "published_at": "2026-12-31",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Governor of Virginia",
+          "title": "Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+          "published_at": "2026-12-31",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "FOX 5 DC",
+          "title": "Virginia declares state of emergency after cyberattacks hit social services, wildlife systems",
+          "url": "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks",
+          "published_at": "2026-12-31",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W028",
+      "slug": "trump-nothing-imminent-iran",
+      "event_date": "2026-12-31",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Iran",
+      "headline": "Trump says “nothing imminent” on Iran strikes; Tehran says it is ready for war",
+      "summary": "Speaking at Mar-a-Lago on New Year’s Eve, President Trump said nothing was imminent but that Iran was “misbehaving.” Hours earlier, Foreign Minister Abbas Araghchi said Iran was “more ready than any time before” for war. Iran’s foreign ministry said it would host a regional security meeting in the coming days. Axios reported that ministers from Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday, according to Al Jazeera.",
+      "unknown": "Asked whether he had decided to resume strikes, Trump said he “wouldn’t tell you” if he had. His remarks do not rule out an attack.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Bloomberg via The Irish Times",
+          "title": "Trump says ‘nothing imminent’ on Iran amid worries of new strikes",
+          "url": "https://www.irishtimes.com/world/us/2027/01/01/trump-say-nothing-imminent-on-iran-amid-worries-of-new-strikes/",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W029",
+      "slug": "trump-cuba-ground-troops-option",
+      "event_date": "2026-12-31",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Cuba",
+      "headline": "Trump declines to rule out ground troops in Cuba",
+      "summary": "Asked on New Year’s Eve whether he could “free Cuba” without ground troops, President Trump said “all options are open.” He also said he expected the Castro family to leave the island. Cuba increased its military presence in Havana the same day. Its president proposed talks with Washington on equal terms.",
+      "unknown": "No deployment has been announced in the reports we read. Nothing in them confirms that the Castro family has agreed to leave.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "USA TODAY via AOL",
+          "title": "Trump says he expects Castros to leave Cuba at New Year’s Eve bash",
+          "url": "https://www.aol.com/articles/trump-says-expects-castros-leave-052950000.html",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Demócrata",
+          "title": "Cuba receives 2027 with a military deployment in Havana and fear of new attacks from the US",
+          "url": "https://www.democrata.es/en/international/cuba-receives-2027-with-a-military-deployment-in-havana-and-fear-of-new-attacks-from-the-us/",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W030",
+      "slug": "new-year-truce-violations",
+      "event_date": "2027-01-01",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Russia / Ukraine",
+      "headline": "Ukraine says six civilians have been killed since the New Year truce began",
+      "summary": "Ukraine’s General Staff counted 5,726 Russian violations by 8 a.m. on January 1, mostly drone strikes, and said 15 people were wounded. Russia’s defense ministry accused Ukraine of more than 4,000 violations. The two sides still exchanged 700 prisoners on December 31. The truce is due to end at midnight Moscow time as January 2 begins.",
+      "unknown": "The counts come from the warring parties, and the reports we read do not verify them independently. Neither side had declared the truce over.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Associated Press via WSLS",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+          "url": "https://www.wsls.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Interfax-Ukraine",
+          "title": "Russia violates New Year ceasefire 5,726 times, six civilians killed, 15 more injured - General Staff",
+          "url": "https://en.interfax.com.ua/news/general/1260735.html",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "ABC News (Australia)",
+          "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
+          "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W031",
+      "slug": "north-korea-icbm-units-january",
+      "event_date": "2026-12-29",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "military_logistics",
+      "label": "North Korea / Nuclear forces",
+      "headline": "Kim says two new long-range missile units will go on duty in January",
+      "summary": "Kim Jong Un told North Korea’s parliament on December 29 that mobile and silo-based intercontinental missiles were deployed “in three directions” during 2026. Two more units with mobile launchers are to begin combat duty in January. One analyst told Reuters it was the first time Kim had publicly announced such deployments.",
+      "unknown": "The claims have not been independently verified. Kim gave no locations, missile types or numbers. North Korea has not flight-tested an intercontinental missile since October 2024.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "IntelliNews via Yahoo News",
+          "title": "North Korea’s Kim says ICBMs deployed in three areas, two new missile units on duty from January",
+          "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-says-icbms-022110830.html",
+          "published_at": "2026-12-31",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "The Defense Post",
+          "title": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
+          "url": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
+          "published_at": "2026-12-30",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W032",
+      "slug": "nato-russia-nuclear-weapon-space",
+      "event_date": "2026-12-30",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "geopolitical_developments",
+      "label": "NATO / Russia",
+      "headline": "NATO chief says alliance is preparing for a possible Russian nuclear weapon in space",
+      "summary": "Mark Rutte told the German news agency dpa that NATO must stay ahead of what Russia is doing. German media reported in November that Western intelligence agencies had warned Russia could launch a nuclear-armed satellite within 60 days. Such a weapon could disable entire satellite networks. Moscow denies the allegation.",
+      "unknown": "Rutte did not directly answer whether Russia had deployed or planned to deploy such a weapon, or say whether NATO could prevent it. We have not seen the intelligence or the original interview.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "TRT World",
+          "title": "NATO vows to ‘stay ahead’ of Russia’s alleged nuclear plans in space",
+          "url": "https://trtworld.com/article/2bdf4b3b8bdd",
+          "published_at": "",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "UNN",
+          "title": "Rutte: NATO is preparing for the threat of Russia deploying nuclear weapons in space",
+          "url": "https://unn.ua/en/news/rutte-rutte-nato-is-preparing-for-the-threat-of-russia-deploying-nuclear-weapons-in-space",
+          "published_at": "2026-12-30",
+          "read_on": "2027-01-01"
+        }
+      ],
+      "date_note": "Interview reported"
+    },
+    {
+      "id": "W033",
+      "slug": "red-sea-drifting-mines",
+      "event_date": "2026-12-31",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "civilian_infrastructure",
+      "label": "Red Sea shipping",
+      "headline": "Saudi-led coalition says it removed 26 drifting mines from Red Sea shipping routes",
+      "summary": "The coalition accused Yemen’s Houthis of laying the mines in the southern Red Sea and called it “an act of maritime terrorism.” Yemen’s government separately reported four Houthi mines washed ashore near the port of Midi. With traffic through Hormuz restricted, the Red Sea is a key route for oil exports.",
+      "unknown": "The count and the attribution come from a party to the conflict. The reports we read include no Houthi response and no outside confirmation. It is unclear whether the four mines ashore are part of the 26.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The National",
+          "title": "Saudi-led coalition says Houthis have positioned naval mines in Red Sea",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/",
+          "published_at": "2026-12-31",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "Saudi-led coalition accuses Houthis of deploying mines in Red Sea",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea",
+          "published_at": "2026-12-31",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W034",
+      "slug": "al-faya-tanker-crew-missing",
+      "event_date": "2026-12-31",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "civilian_infrastructure",
+      "label": "Strait of Hormuz",
+      "headline": "Three crew missing after a projectile hits a supertanker in the Strait of Hormuz",
+      "summary": "The Liberia-flagged Al Faya was struck on December 31 while heading for Fujairah, India’s shipping minister said. Two of the missing are Indian. The International Maritime Organization has confirmed 171 incidents and at least 27 seafarer deaths in the strait and wider Middle East since the Iran war began in February, The National reported.",
+      "unknown": "The reports do not say who fired the projectile. Search and rescue was still under way when they were published.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The National",
+          "title": "Indian consulate in Dubai focuses on safety of sailors after tanker attack in Strait of Hormuz",
+          "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "The Week",
+          "title": "Two Indian seafarers missing after projectile strikes oil tanker in Strait of Hormuz",
+          "url": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W035",
+      "slug": "brent-90-year-end",
+      "event_date": "2026-12-31",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "financial_insurance",
+      "label": "Oil prices",
+      "headline": "Brent crude jumps 7% to $90.33 on reports of possible Iran strikes",
+      "summary": "The international oil benchmark rose $6.01 on December 31 and ended 2026 about 48% higher, its largest annual gain since 2021. The National linked the move to reports that the White House was weighing new strikes. The war has disrupted tanker traffic through Hormuz since late February.",
+      "unknown": "Most banks and agencies expect lower prices in 2027, and the US Energy Information Administration forecasts an average of $85. Those forecasts depend on how the conflict develops.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The National",
+          "title": "Brent posts biggest annual gain in five years as Iran looms over 2027",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W036",
+      "slug": "ebola-drc-14000-cases",
+      "event_date": "2026-12-28",
+      "logged_at": "2027-01-01T06:47:00-05:00",
+      "sector": "medical_preparedness",
+      "label": "Ebola / DR Congo",
+      "headline": "Congo’s Ebola outbreak passes 14,000 cases and 7,000 deaths",
+      "summary": "Congolese health authorities reported 7,184 deaths and a newly affected health zone, Kamango in North Kivu, in data through December 28, UN News said. Ituri and North Kivu accounted for all 55 new cases in the latest daily report. Four other provinces have gone 42 days without a case, the threshold for being declared free of Ebola.",
+      "unknown": "The true toll may be higher. Reuters found local counts in a rebel-held area four times the government’s figures there, CIDRAP reported, and WHO says it is working to reconcile the discrepancies.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "UN News",
+          "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+          "url": "https://news.un.org/en/story/2026/12/1169090",
+          "published_at": "2026-12-30",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "CIDRAP",
+          "title": "Ebola deaths near 7,100 in DR Congo as healthcare professionals work to stem flood-related cholera outbreak",
+          "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-near-7100-dr-congo-healthcare-professionals-work-stem-flood-related-cholera",
+          "published_at": "",
+          "read_on": "2027-01-01"
+        }
+      ],
+      "date_note": "Data through"
     }
   ]
 }
