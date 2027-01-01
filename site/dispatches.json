@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:47:00-05:00",
+  "updated_at": "2027-01-01T18:46:42-05:00",
   "entries": [
     {
       "id": "W001",
@@ -27,8 +27,7 @@
           "published_at": "2026-12-28",
           "read_on": "2026-12-31"
         }
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "W002",
@@ -978,6 +977,135 @@
         }
       ],
       "date_note": "Data through"
+    },
+    {
+      "id": "W037",
+      "slug": "us-israel-resume-strikes-iran",
+      "event_date": "2027-01-01",
+      "date_note": "US Eastern date; January 2 in Iran",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Israel / Iran",
+      "headline": "US and Israel resume major strikes on Iran; Tehran launches missiles",
+      "summary": "President Trump said on January 1 that the US had struck Iran with missiles, aircraft and drones. Israel’s military said it hit commanders, missile launch sites and air defenses in central and western Iran. Israel then reported missiles launched from Iran, and Iranian state television said its forces had begun firing. Trump warned that Iran’s energy and infrastructure would be “obliterated” if it attacked those of its neighbors.",
+      "unknown": "The reports we read give no casualty figures or damage assessment, and none names a nuclear site as hit, though Israel said it aims to degrade Iran’s nuclear program. Axios reported, citing unnamed sources, that Israel tried to kill Supreme Leader Mojtaba Khamenei. That is not confirmed. Events were still unfolding when this entry was written.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "ABC News (Australia)",
+          "title": "Iran live updates: US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Associated Press via ABC13",
+          "title": "US strikes Iran: President Donald Trump says United States, Israel have launched joint campaign against Iran on New Year’s Day",
+          "url": "https://abc13.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Axios",
+          "title": "Trump threatens Iran obliteration as US launches new strikes",
+          "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+          "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "W038",
+      "slug": "uk-withdraws-tehran-embassy-staff",
+      "event_date": "2027-01-01",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "geopolitical_developments",
+      "label": "UK / Iran",
+      "headline": "UK pulls its embassy staff out of Tehran hours before strikes resume",
+      "summary": "The Foreign Office said on January 1 that it had temporarily withdrawn staff because of the security situation, calling it a “precautionary measure.” The embassy continues to work remotely. Britain also withdrew its Tehran staff in February, before the war began, and in July, when fighting restarted.",
+      "unknown": "The reports we read do not say whether London had been told that strikes were coming.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "BBC via AOL",
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "url": "https://www.aol.com/articles/staff-temporarily-pulled-uk-embassy-191015000.html",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "UK withdraws staff from embassy in Tehran",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W039",
+      "slug": "intelligence-letter-congress-cuba-drones",
+      "event_date": "2027-01-01",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Cuba",
+      "headline": "US agencies tell Congress Cuba sped up its drone program, but show no evidence of an imminent attack",
+      "summary": "A letter signed by leaders of the CIA, the national intelligence director’s office and other agencies says Cuban officials “more urgently requested” drones from another country in early 2026. AP reported that the letter gives no evidence that Cuba was planning an imminent attack. President Trump had called the program bombed on December 28 a “direct threat.” Cuba denies having weapons that pose a threat.",
+      "unknown": "We read AP’s account of the letter, not the letter itself. It does not establish whether classified evidence exists. Senator Mark Warner said it mostly restates public information.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Associated Press via ABC News",
+          "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+          "url": "https://abcnews.com/US/wireStory/us-intel-agencies-brief-congress-provide-evidence-cuba-139298570",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Associated Press via PBS NewsHour",
+          "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+          "url": "https://pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W040",
+      "slug": "north-korea-claims-missile-interception",
+      "event_date": "2027-01-01",
+      "date_note": "State media report published",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "military_logistics",
+      "label": "North Korea / Missile defense",
+      "headline": "North Korea claims its first interception of ballistic missiles",
+      "summary": "State media reported on January 1 that Kim Jong Un said a new air-defense missile had intercepted “various” ballistic missiles in a December 16 test. He was visiting a factory that appears to make the weapon. South Korea’s military had detected several launches toward the Yellow Sea that day. Seoul Economic Daily described the interception claim as North Korea’s first.",
+      "unknown": "The claim has not been confirmed. Kim denied receiving foreign help, amid speculation about Russian assistance. The factory’s location was not disclosed.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Korea Times",
+          "title": "N. Korean leader touts ‘pivotal breakthrough’ in anti-missile defense",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270101/n-korean-leader-touts-pivotal-breakthrough-in-anti-air-missile-interception",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Seoul Economic Daily",
+          "title": "North Korea Unveils New Air Defense Missile, Claims First Interception of Ballistic Missile",
+          "url": "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
     }
   ]
 }
