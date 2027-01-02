@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:47:00-05:00",
+  "updated_at": "2027-01-02T06:46:20-05:00",
   "entries": [
     {
       "id": "W001",
@@ -27,8 +27,7 @@
           "published_at": "2026-12-28",
           "read_on": "2026-12-31"
         }
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "W002",
@@ -978,6 +977,339 @@
         }
       ],
       "date_note": "Data through"
+    },
+    {
+      "id": "W037",
+      "slug": "us-israel-resume-strikes-iran",
+      "event_date": "2027-01-01",
+      "date_note": "US Eastern date; January 2 in Iran",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Israel / Iran",
+      "headline": "US and Israel resume major strikes on Iran; Tehran launches missiles",
+      "summary": "President Trump said on January 1 that the US had struck Iran with missiles, aircraft and drones. Israel’s military said it hit commanders, missile launch sites and air defenses in central and western Iran. Israel then reported missiles launched from Iran, and Iranian state television said its forces had begun firing. Trump warned that Iran’s energy and infrastructure would be “obliterated” if it attacked those of its neighbors.",
+      "unknown": "The reports we read give no casualty figures or damage assessment, and none names a nuclear site as hit, though Israel said it aims to degrade Iran’s nuclear program. Axios reported, citing unnamed sources, that Israel tried to kill Supreme Leader Mojtaba Khamenei. That is not confirmed. Events were still unfolding when this entry was written.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "ABC News (Australia)",
+          "title": "Iran live updates: US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Associated Press via ABC13",
+          "title": "US strikes Iran: President Donald Trump says United States, Israel have launched joint campaign against Iran on New Year’s Day",
+          "url": "https://abc13.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Axios",
+          "title": "Trump threatens Iran obliteration as US launches new strikes",
+          "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+          "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "W038",
+      "slug": "uk-withdraws-tehran-embassy-staff",
+      "event_date": "2027-01-01",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "geopolitical_developments",
+      "label": "UK / Iran",
+      "headline": "UK pulls its embassy staff out of Tehran hours before strikes resume",
+      "summary": "The Foreign Office said on January 1 that it had temporarily withdrawn staff because of the security situation, calling it a “precautionary measure.” The embassy continues to work remotely. Britain also withdrew its Tehran staff in February, before the war began, and in July, when fighting restarted.",
+      "unknown": "The reports we read do not say whether London had been told that strikes were coming.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "BBC via AOL",
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "url": "https://www.aol.com/articles/staff-temporarily-pulled-uk-embassy-191015000.html",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "UK withdraws staff from embassy in Tehran",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W039",
+      "slug": "intelligence-letter-congress-cuba-drones",
+      "event_date": "2027-01-01",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Cuba",
+      "headline": "US agencies tell Congress Cuba sped up its drone program, but show no evidence of an imminent attack",
+      "summary": "A letter signed by leaders of the CIA, the national intelligence director’s office and other agencies says Cuban officials “more urgently requested” drones from another country in early 2026. AP reported that the letter gives no evidence that Cuba was planning an imminent attack. President Trump had called the program bombed on December 28 a “direct threat.” Cuba denies having weapons that pose a threat.",
+      "unknown": "We read AP’s account of the letter, not the letter itself. It does not establish whether classified evidence exists. Senator Mark Warner said it mostly restates public information.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Associated Press via ABC News",
+          "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+          "url": "https://abcnews.com/US/wireStory/us-intel-agencies-brief-congress-provide-evidence-cuba-139298570",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Associated Press via PBS NewsHour",
+          "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+          "url": "https://pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W040",
+      "slug": "north-korea-claims-missile-interception",
+      "event_date": "2027-01-01",
+      "date_note": "State media report published",
+      "logged_at": "2027-01-01T18:46:42-05:00",
+      "sector": "military_logistics",
+      "label": "North Korea / Missile defense",
+      "headline": "North Korea claims its first interception of ballistic missiles",
+      "summary": "State media reported on January 1 that Kim Jong Un said a new air-defense missile had intercepted “various” ballistic missiles in a December 16 test. He was visiting a factory that appears to make the weapon. South Korea’s military had detected several launches toward the Yellow Sea that day. Seoul Economic Daily described the interception claim as North Korea’s first.",
+      "unknown": "The claim has not been confirmed. Kim denied receiving foreign help, amid speculation about Russian assistance. The factory’s location was not disclosed.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "The Korea Times",
+          "title": "N. Korean leader touts ‘pivotal breakthrough’ in anti-missile defense",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270101/n-korean-leader-touts-pivotal-breakthrough-in-anti-air-missile-interception",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        },
+        {
+          "publisher": "Seoul Economic Daily",
+          "title": "North Korea Unveils New Air Defense Missile, Claims First Interception of Ballistic Missile",
+          "url": "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first",
+          "published_at": "2027-01-01",
+          "read_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "W041",
+      "slug": "fordow-natanz-nuclear-sites-struck",
+      "event_date": "2027-01-02",
+      "logged_at": "2027-01-02T06:46:20-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Iran / Nuclear sites",
+      "headline": "Iran’s Fordow and Natanz nuclear sites are struck again",
+      "summary": "Iran’s Atomic Energy Organization said the underground Fordow enrichment plant was hit before dawn on January 2 and Natanz around midday. Israel’s military said it was striking Natanz and accused Iran of secretly rebuilding enrichment there. Iran told the UN nuclear agency, the IAEA, that radiation outside Fordow had not risen.",
+      "unknown": "The radiation report comes from Iranian authorities, and we found no reading for Natanz. The extent of damage is not known. Iran has refused inspections of previously bombed sites, so the IAEA cannot independently check them or the uranium stored in the country.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "bne IntelliNews",
+          "title": "Israel strikes Iran’s Natanz uranium enrichment complex",
+          "url": "https://www.intellinews.com/israel-strikes-irans-natanz-uranium-enrichment-complex/",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "ABC News (Australia)",
+          "title": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be ‘prolonged’",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Associated Press via WSLS",
+          "title": "The Latest: Iran war reignited with new strikes from US and Israel",
+          "url": "https://www.wsls.com/news/world/2027/01/02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "W042",
+      "slug": "iran-retaliates-gulf-states",
+      "event_date": "2027-01-02",
+      "logged_at": "2027-01-02T06:46:20-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Iran / Gulf states",
+      "headline": "Iran fires on Israel and Gulf states; four people killed by debris in Kuwait and Dubai",
+      "summary": "Iran’s Revolutionary Guards said they had targeted US and Israeli military sites across the region. Saudi Arabia said it intercepted five ballistic missiles, and Jordan said it destroyed seven. Falling debris killed three Egyptians in Kuwait and an Indian national in Dubai, according to authorities there. Qatar reported damage from a drone but no injuries.",
+      "unknown": "The Guards’ claims of hits on military bases have not been independently verified. US Central Command had not told Stars and Stripes whether American personnel or bases were affected.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Stars and Stripes",
+          "title": "Countries hosting US troops report incoming fire as Iran retaliates",
+          "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Times Kuwait",
+          "title": "Three Egyptian nationals killed, three injured in Iranian attacks on Kuwait",
+          "url": "https://timeskuwait.com/three-egyptian-nationals-killed-three-injured-in-iranian-attacks-on-kuwait/",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Iran attacks Gulf states, Jordan and Israel in retaliation",
+          "url": "https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "US and Israel attack Iran again: What we know so far",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "W043",
+      "slug": "iran-tanker-ban-qatar-ports-shut",
+      "event_date": "2027-01-02",
+      "logged_at": "2027-01-02T06:46:20-05:00",
+      "sector": "civilian_infrastructure",
+      "label": "Gulf / Energy shipping",
+      "headline": "Iran bars tankers from Gulf oil terminals; Qatar empties two main energy ports",
+      "summary": "Iran’s Revolutionary Guards said tankers may not dock at oil terminals in the Persian Gulf or Gulf of Oman from 5 p.m. Tehran time on January 2. They called any terminal that defies the order a “legitimate target.” QatarEnergy suspended port operations at Ras Laffan and Mesaieed until further notice and told all vessels to leave. A senior Iranian official told Reuters that ports, oil terminals and undersea internet cables would be targeted if strikes continue.",
+      "unknown": "This entry was written before the ban’s start time, so whether Iran will enforce it is not known. The reports we read do not say how long Qatar’s ports will stay shut or how much gas supply is affected.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Reuters via The Times of Israel",
+          "title": "IRGC bans oil tankers from docking at Persian Gulf and Gulf of Oman terminals",
+          "url": "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "title": "QatarEnergy halts Ras Laffan, Mesaieed ports, orders all vessels out",
+          "url": "https://www.turkiyetoday.com/region/qatarenergy-halts-ras-laffan-mesaieed-ports-orders-all-vessels-out-3235738",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "ABC News (Australia)",
+          "title": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be ‘prolonged’",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "W044",
+      "slug": "khamenei-targeted-fate-unclear",
+      "event_date": "2027-01-02",
+      "logged_at": "2027-01-02T06:46:20-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Iran / Leadership",
+      "headline": "Israel says it targeted Iran’s supreme leader; his fate is unclear",
+      "summary": "Israel’s military said it targeted Mojtaba Khamenei and was awaiting the results. President Trump told The New York Times the chance that Khamenei and the Revolutionary Guards’ commander had been killed was “50-50, maybe 70-30.” Iranian state television confirmed the death of Saeed Jalili, a Khamenei representative. CNN, citing Iranian state-affiliated media, reported at least 37 people killed in Iran.",
+      "unknown": "Neither Khamenei’s death nor his survival is established in the reports we read. The casualty count is early and has not been independently checked.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "ABC News (Australia)",
+          "title": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be ‘prolonged’",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "US and Israel attack Iran again: What we know so far",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "W045",
+      "slug": "new-year-truce-ends-ukraine",
+      "event_date": "2027-01-02",
+      "logged_at": "2027-01-02T06:46:20-05:00",
+      "sector": "geopolitical_developments",
+      "label": "Russia / Ukraine",
+      "headline": "New Year truce ends and Russian drone attacks resume; Ukraine counts 16 civilians killed during it",
+      "summary": "The 48-hour ceasefire expired late on January 1. Ukraine’s air force said Russia launched 107 drones and guided missiles overnight, hitting nine locations. Ukraine’s General Staff raised its count of civilians killed during the truce from six to 16. US European Command said there had been no major long-range strikes while it was in force. Another pause is due from January 6 to 8.",
+      "unknown": "The casualty and violation counts come from Ukraine’s military and are not independently confirmed. Russia accused Ukraine of more than 4,000 violations.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "Euronews",
+          "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire",
+          "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Kyiv Post",
+          "title": "9,775 New Year Truce Violations, 16 Civilians Killed as Russia Launches 107 Drones at Ukraine",
+          "url": "https://kyivpost.com/post/94360",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "W046",
+      "slug": "us-positions-assets-second-cuba-strike",
+      "event_date": "2027-01-01",
+      "date_note": "Report published",
+      "logged_at": "2027-01-02T06:46:20-05:00",
+      "sector": "geopolitical_developments",
+      "label": "US / Cuba",
+      "headline": "US is moving forces for a possible second strike on Cuba, Wall Street Journal reports",
+      "summary": "The Journal reported on January 1, citing unnamed US officials, that the Pentagon is positioning equipment so it can act quickly if President Trump orders more air strikes. He has reportedly not made a final decision. Washington is waiting for Havana’s response to its demands.",
+      "unknown": "We read other outlets’ accounts of the report, not the original. They do not identify the equipment, the possible targets or any timing.",
+      "evidence": "reported",
+      "sources": [
+        {
+          "publisher": "commonspace.eu",
+          "title": "The Wall Street Journal reports: US military preparing for possible second attack on Cuba",
+          "url": "https://www.commonspace.eu/news/wall-street-journal-reports-us-military-preparing-possible-second-attack-cuba",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        },
+        {
+          "publisher": "Army Recognition",
+          "title": "U.S. Reportedly Moves Military Assets for Possible Second Round of Strikes on Cuba",
+          "url": "https://www.armyrecognition.com/news/army-news/2027/u-s-reportedly-moves-military-assets-for-possible-second-round-of-strikes-on-cuba",
+          "published_at": "2027-01-02",
+          "read_on": "2027-01-02"
+        }
+      ]
     }
   ]
 }
